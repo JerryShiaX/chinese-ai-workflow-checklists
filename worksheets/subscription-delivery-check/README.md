@@ -1,6 +1,6 @@
 # ChatGPT Plus 一个月怎么选和查单
 
-这份核对表适合先用 Free 做过试用、决定只购买一个月的人。保留当前账号时，先确认现有订阅和续费状态。购买单独账号时，先弄清账号归属、交付和售后。手册由 G神数字商品商城运营方编写，商城独立经营，与 OpenAI 无官方隶属或授权合作关系。
+这份核对表适合先用 Free 做过试用、决定只购买一个月的人。保留当前账号时，先确认现有订阅和续费状态。购买单独账号时，先弄清账号归属、交付和售后。手册由 G神数字商品商城运营方编写，商城独立经营，与 OpenAI、Anthropic 无官方隶属或授权合作关系。
 
 ## 付款前核对商品
 
@@ -23,6 +23,13 @@
 [打开 G神「我的订单」](https://ultralinktls.cn/GGOD/order) · [核对 G神交付和售后](https://ultralinktls.cn/GGOD/guide/shop-orders-and-support?via=github-delivery-checklist) · [OpenAI 官方发票说明](https://help.openai.com/en/articles/12356340-finding-past-chatgpt-invoices)
 
 查问题时记下商品、支付时间和页面显示的交付状态。给客服订单号即可开始核查。账号密码、验证码和完整 Session 请勿填到问卷、文章评论或客服聊天。
+
+## 同时在比较 Claude Pro 时怎么核对
+
+| 要确认的事 | 看哪份记录 |
+| --- | --- |
+| 商城订单付款后会收到什么 | G神这款 Claude Pro 商品交付单独的成品账号，由客服人工办理。付款前先向商家确认交付时间，并在商品原页核对账号和售后约定。 [G神 Claude Pro 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-PRO-PREVIEW) |
+| 原来自己订的 Claude Pro 何时续费 | 网页购买查原账号的 Claude 账单，App 内购买查原应用商店。结算日期、已付周期和商家约定的质保日期分别记录。 [Anthropic 官方账单说明](https://support.claude.com/zh-CN/articles/8325618) · [用虚拟日期练习核对订阅与质保期限](https://jerryshiax.github.io/chinese-ai-workflow-checklists/claude-period-check/) |
 
 ## 已有 Plus，要升级 Pro 时怎么核对
 
