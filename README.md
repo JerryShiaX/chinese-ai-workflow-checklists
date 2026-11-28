@@ -58,6 +58,10 @@
 
 [三道题与逐步答案](worksheets/subscription-cost-check/README.md) · [可下载的输入和预期结果](worksheets/subscription-cost-check/examples.json) · [在线费用计算器](https://ultralinktls.cn/GGOD/guide/cost-calculator)
 
+## 会议纪要怎么处理撤回的待办
+
+用一段[五句合成转录](worksheets/meeting-corrections/meeting-excerpt.txt)测试 ChatGPT 或 Claude 能否区分撤回的外部安排与仍要执行的内部任务。做完后再用[参考记录](worksheets/meeting-corrections/answer-key.txt)检查四组信息。特别核对 12 月 1 日外部发送已撤回，12 月 2 日收齐材料交内部审核仍有效。 [会议纪要指南与入口核对](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-meeting-notes#withdrawn-action)
+
 ## 官方参考
 
 截至 2026 年 11 月 28 日，OpenAI 公告称 Plus、Pro 和 Business 将从 12 月起共享 ChatGPT 与 Codex 用量，部分账号可能提前看到变化。Instant 聊天不计入这项共享额度，实际读数在账号的「设置 → 用量」核对。 [OpenAI 用量说明](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
