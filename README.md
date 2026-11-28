@@ -56,4 +56,4 @@ Free 和 Plus 的工具可用性、用量和选项以账号实际显示为准。
 
 ## 编写者
 
-本手册由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI、Anthropic 无官方隶属关系。如需核对商城的交付方式与订单信息，可查看[G神商城的商品与交付说明](https://ultralinktls.cn/GGOD/shop#subscription-info)。
+本手册由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI、Anthropic 无官方隶属关系。完成试用、确实需要升级时，可以查看[ChatGPT Plus 一个月的账号与交付方式](https://ultralinktls.cn/GGOD/guide/how-to-subscribe#redeem)，核对选购的商品和付款后会收到什么。
