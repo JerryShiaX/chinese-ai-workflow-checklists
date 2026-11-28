@@ -1,0 +1,75 @@
+{
+  "exampleAmounts": "synthetic",
+  "rateUnit": "CNY per unit of source currency",
+  "sourceFeeUnit": "source currency",
+  "localFeeUnit": "CNY",
+  "difference": "quoteA minus quoteB in CNY cents",
+  "cases": [
+    {
+      "id": "usd-tax-and-separate-cny-fee",
+      "quoteA": {
+        "currency": "USD",
+        "amount": "19.25",
+        "sourceFee": "0.75",
+        "rate": "7.13",
+        "localFee": "2.50"
+      },
+      "quoteB": {
+        "currency": "CNY",
+        "amount": "144.95",
+        "sourceFee": "0",
+        "rate": "1",
+        "localFee": "0"
+      },
+      "expectedCents": {
+        "quoteA": 14510,
+        "quoteB": 14495,
+        "difference": 15
+      }
+    },
+    {
+      "id": "posted-cny-includes-bank-fee",
+      "quoteA": {
+        "currency": "CNY",
+        "amount": "145.10",
+        "sourceFee": "0",
+        "rate": "1",
+        "localFee": "0"
+      },
+      "quoteB": {
+        "currency": "CNY",
+        "amount": "144.95",
+        "sourceFee": "0",
+        "rate": "1",
+        "localFee": "0"
+      },
+      "expectedCents": {
+        "quoteA": 14510,
+        "quoteB": 14495,
+        "difference": 15
+      }
+    },
+    {
+      "id": "php-round-final-total-once",
+      "quoteA": {
+        "currency": "PHP",
+        "amount": "101.00",
+        "sourceFee": "0",
+        "rate": "0.1265",
+        "localFee": "0.25"
+      },
+      "quoteB": {
+        "currency": "CNY",
+        "amount": "13.01",
+        "sourceFee": "0",
+        "rate": "1",
+        "localFee": "0"
+      },
+      "expectedCents": {
+        "quoteA": 1303,
+        "quoteB": 1301,
+        "difference": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT Free 与 Plus 实操练习｜CSV、PDF 图表与账单复算</title>
+<meta name="description" content="下载合成 CSV、两页 PDF 和三组账单数据，用同一份材料核对 ChatGPT Free 与 Plus 的输出、PDF 图表识别和人民币实付。">
+<link rel="canonical" href="https://jerryshiax.github.io/chinese-ai-workflow-checklists/">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"LearningResource",
+ "name":"ChatGPT Free 与 Plus 实操练习",
+ "url":"https://jerryshiax.github.io/chinese-ai-workflow-checklists/",
+ "description":"用合成 CSV、两页 PDF 和账单样例核对输出与计算。",
+ "inLanguage":"zh-CN",
+ "isAccessibleForFree":true,
+ "author":{"@type":"Organization","name":"G神数字商品商城","url":"https://ultralinktls.cn/GGOD/guide/service"}
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="column">
+    <h1>ChatGPT Free 与 Plus 实操练习</h1>
+    <p>用同一份材料试两次，再核对结果。三组练习用的是合成数据，可以直接下载。</p>
+    <nav aria-label="练习目录"><a href="#csv">表格复算</a><a href="#pdf">PDF 图表</a><a href="#billing">账单换算</a></nav>
+  </div>
+</header>
+<main class="column">
+  <article id="csv">
+    <h2>表格里有负数退货，合计怎么算</h2>
+    <p>在新对话中上传同一份三行报价。要求按 T1、T2、T3 保留行号，把箱统一换算成件，负数按退货处理，并写出每行的数量和金额。</p>
+    <details><summary>对照答案</summary><p>三个金额依次为 96.00、120.00 和 −12.00 元，总计 19 件和 204.00 元。三行都要能从换算式复算，合计只含表里的货品。</p></details>
+    <p class="links"><a href="samples/plus-trial-quote.csv" download>下载练习 CSV</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-free-vs-plus-trial#task-spreadsheet">看同题比较方法</a></p>
+  </article>
+  <article id="pdf">
+    <h2>能读 PDF 文字，为什么漏掉图表</h2>
+    <p>在聊天附件里上传两页 PDF。先问第一页的校验码，再问第二页 Batch B 的数值和单位。如果漏了第二页，在另一个新对话里只传第二页的原图，重问同一个问题。</p>
+    <details><summary>怎么记录结果</summary><p>第 1 页校验码是 PDF-K62，第 2 页 Batch B 是 37 分钟。文字与图表分开记录。图表结果要写出页码、标签、数值和单位。只在上传原图时答对，就继续核对 PDF 被当作聊天附件还是只存入项目资料。</p></details>
+    <p class="links"><a href="samples/two-page-reading-check.pdf" download>下载两页 PDF</a><a href="samples/chart-page.png" download>下载图表原图</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart">看完整流程和答案</a></p>
+  </article>
+  <article id="billing">
+    <h2>人民币入账已含费用，避免重复加</h2>
+    <p>如果银行明细显示 145.10 元已含税费和银行手续费，实付就记 145.10 元。另一份同口径报价为 144.95 元时，差额是 0.15 元。只有确实另扣的费用才加一次。</p>
+    <details><summary>换算时什么时候取整</summary><p>在练习中先完成外币乘汇率和人民币费用相加，再把合计保留两位小数。核对自己的实际账单时，以银行卡最终入账的每一笔为准。</p></details>
+    <p class="links"><a href="samples/cny-cost-examples.json" download>下载三组输入与答案</a><a href="https://ultralinktls.cn/GGOD/guide/cost-calculator">用公开计算器复算</a></p>
+  </article>
+</main>
+<footer class="column">
+  <p>练习由 G神商城运营方整理。各组题用于复现计算或识别流程。自己的用量和功能以账号实际显示为准。</p>
+  <a href="https://github.com/JerryShiaX/chinese-ai-workflow-checklists">查阅练习源码及版本</a>
+</footer>
+</body>
+</html>
