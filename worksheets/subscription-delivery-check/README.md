@@ -47,6 +47,11 @@ G神商城的本人账号版支持支付宝和微信支付。付款确认并完�
 | 商城订单付款后会收到什么 | G神这款 Claude Pro 商品交付单独的成品账号，由客服人工办理。付款前先向商家确认交付时间，并在商品原页核对账号和售后约定。 [G神 Claude Pro 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-PRO-PREVIEW?via=github-delivery-checklist) |
 | 原来自己订的 Claude Pro 何时续费 | 网页购买查原账号的 Claude 账单，App 内购买查原应用商店。结算日期、已付周期和商家约定的质保日期分别记录。 [Anthropic 官方账单说明](https://support.claude.com/zh-CN/articles/8325618) · [用虚拟日期练习核对订阅与质保期限](https://jerryshiax.github.io/chinese-ai-workflow-checklists/claude-period-check/) |
 
+### Claude Max 和 Ultra 的交付时间怎么核对
+
+- **Claude Max 成品账号**在邮箱验证完成后开始制作，预计两天内由客服线上交付。质保期一个月，符合商品约定的封号可免费换新，最多三次。 [Claude Max 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-MAX-5X-PREVIEW)
+- **Claude Ultra（原 Max 20x）**需下单前向客服确认交付方式和适用条件，付款后凭订单号安排交付。预计交付时间要向客服确认。质保覆盖订阅权益，封号除外。 [Claude Ultra 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU41764CEDEC9B47C4AC08D79D740AFAEF)
+
 需要一起比较 Claude Pro、Max 和 Ultra 时，可打开 [Claude 在售目录文本版](https://ultralinktls.cn/GGOD/shop/category/claude.md)，从各条目进入商品原页核对交付和售后。
 
 ## 已有 Plus，要升级 Pro 时怎么核对
