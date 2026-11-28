@@ -25,7 +25,7 @@
   <div class="column">
     <h1>ChatGPT Free 与 Plus 实操练习</h1>
     <p>用同一份材料试两次，再核对结果。表格、PDF 和账单练习的合成资料可以下载。</p>
-    <nav aria-label="练习目录"><a href="#csv">表格复算</a><a href="#pdf">PDF 图表</a><a href="#billing">账单换算</a><a href="#merchant-offer-check">商品与交付核对</a><a href="api-credit-check/">API 积分练习</a><a href="claude-period-check/">Claude 订阅日期练习</a></nav>
+    <nav aria-label="练习目录"><a href="#csv">表格复算</a><a href="#pdf">PDF 图表</a><a href="#export-quote-check">外贸报价复核</a><a href="#billing">账单换算</a><a href="#merchant-offer-check">商品与交付核对</a><a href="api-credit-check/">API 积分练习</a><a href="claude-period-check/">Claude 订阅日期练习</a></nav>
   </div>
 </header>
 <main class="column">
@@ -41,6 +41,12 @@
     <details><summary>怎么记录结果</summary><p>第 1 页校验码是 PDF-K62，第 2 页 Batch B 是 37 分钟。文字与图表分开记录。图表结果要写出页码、标签、数值和单位。只在上传原图时答对，就继续核对 PDF 被当作聊天附件还是只存入项目资料。</p></details>
     <p>第 2 页原图从 PDF 直接提取。参考答案表列出 Batch A、Batch B 和 Batch C 的数值及单位。</p>
     <p class="links"><a href="samples/two-page-reading-check.pdf" download>下载两页 PDF</a><a href="samples/chart-page.png" download>下载第 2 页原图</a><a href="samples/pdf-reading-reference.csv" download>下载参考答案表</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart#reference-values">核对完整答案与步骤</a></p>
+    <section id="export-quote-check" aria-labelledby="export-quote-title">
+      <h3 id="export-quote-title">用英文规格复核外贸报价</h3>
+      <p>用同一封合成询盘练三步。先复算美元报价，再从两份英文包装规格找适用版本和页码，最后写一封只引用已确认信息的英文跟进邮件。</p>
+      <details><summary>核对金额与邮件</summary><p>Rev B 第 17 页明确替代 Rev A。ARC-40 的现行包装为每箱 10 件。逐行复核后，总件数是 24＋18＋10＝52 件，货品小计是 306.70 USD。用旧版每箱 8 件会算成 50 件、290.90 USD。</p><p>运费和最早发货日期仍待确认。英文可写「Freight and the earliest shipping date are pending confirmation.」</p></details>
+      <p class="links"><a href="https://ultralinktls.cn/GGOD/assets/export-quote-trial.csv">下载美元报价练习 CSV</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-claude-export-quote#quote-input">英文规格摘录、提示词与验收表</a></p>
+    </section>
   </article>
   <article id="billing">
     <h2>人民币入账已含费用，避免重复加</h2>
