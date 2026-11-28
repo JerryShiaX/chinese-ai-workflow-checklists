@@ -82,7 +82,9 @@
 
 ## 同一份 PDF 有文字，为什么图表读不到
 
-分别在新对话里上传两页合成 PDF 与第 2 页原图。核对第 1 页的校验码，再核对第 2 页的标签、数字和单位。把项目资料、聊天附件和单独图片的结果分开记，先用实际能通过验收的入口处理任务。 [下载两页 PDF](worksheets/pdf-reading-check.pdf) · [下载第 2 页原图](worksheets/pdf-reading-check-chart.png) · [打开参考答案表（CSV）](worksheets/pdf-chart-reference.csv) · [完整排查步骤](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart)
+用同一账号和模型分别测试直接附 PDF、从已保存的项目资料引用 PDF，以及在新聊天单独上传第 2 页原图。直接附文件的那一轮，用没有预存同份 PDF 的聊天或项目。只引用项目资料的那一轮，消息里不再附文件。第 1 页的校验码是 `PDF-K62`。第 2 页先读 Batch B 的数值和单位，再打开参考答案。 [下载两页 PDF](worksheets/pdf-reading-check.pdf) · [下载第 2 页原图](worksheets/pdf-reading-check-chart.png) · [打开参考答案表（CSV）](worksheets/pdf-chart-reference.csv)
+
+OpenAI 现行说明也适用于在项目聊天或自定义 GPT 对话中直接附 PDF。资料预存为项目文件或 GPT 知识时，内嵌图可能没有纳入。记录实际使用的入口和每轮读数，再判断是否需要改用单独图片。 [OpenAI 官方说明](https://help.openai.com/zh-hans-cn/articles/8555545-uploading-files-and-audio-to-chatgpt) · [四种输入方式对照](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart#official-upload-rules)
 
 ## ChatGPT Plus 商品与订单核对
 
