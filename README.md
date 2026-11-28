@@ -4,6 +4,8 @@
 
 [打开可下载的浏览版练习](https://jerryshiax.github.io/chinese-ai-workflow-checklists/)，在网页里对照表格、PDF 图表和人民币账单样例。
 
+[做三道 ChatGPT API 积分核对题](worksheets/subscription-delivery-check/api-credit-check.md)，练习申领时间、工作区上限和 API 组织归属。
+
 ## 四步试用
 
 ### 1. 准备同样的输入与条件
