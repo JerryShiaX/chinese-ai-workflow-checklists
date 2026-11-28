@@ -1,0 +1,28 @@
+{
+  "synthetic": true,
+  "timezone": "Asia/Shanghai",
+  "date_format_note": "date-only values name days whose time of day is not available",
+  "examples": [
+    {
+      "id": "cancelled-cycle",
+      "delivery": "2026-12-05T18:00:00+08:00",
+      "billing_view": {"status": "cancelled", "paid_through": "2026-12-24T18:00:00+08:00"},
+      "merchant_warranty_end": "2027-01-04",
+      "answer": {"remaining_paid_days_at_delivery": 19, "billing_end_known": true}
+    },
+    {
+      "id": "next-charge",
+      "delivery": "2026-12-05",
+      "billing_view": {"status": "auto_renew_on", "next_charge": "2026-12-27"},
+      "merchant_warranty_end": null,
+      "answer": {"next_charge": "2026-12-27", "billing_end_known": false, "warranty_start_known": false}
+    },
+    {
+      "id": "usage-reset",
+      "usage_view": {"next_weekly_reset": "2026-12-08"},
+      "billing_view": null,
+      "merchant_warranty_text": "质保一个月",
+      "answer": {"usage_reset": "2026-12-08", "billing_end_known": false, "warranty_start_known": false}
+    }
+  ]
+}

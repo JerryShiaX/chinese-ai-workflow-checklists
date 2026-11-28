@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Pro 到期日、续费日和质保日核对练习</title>
+<meta name="description" content="用三份模拟记录区分 Claude Pro 的本期结束日、下次扣费日、用量重置日和商家质保。可下载练习数据。">
+<link rel="canonical" href="https://jerryshiax.github.io/chinese-ai-workflow-checklists/claude-period-check/">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header>
+  <div class="column">
+    <h1>Claude Pro 到期日、续费日和质保日怎么核对</h1>
+    <p>先根据当前账号的账单状态判断日期的含义，再从原订单确认交付时间和商家约定。练习使用模拟记录，所有日期均为北京时间。</p>
+    <nav aria-label="练习导航"><a href="../">全部练习</a><a href="../samples/claude-period-examples.json" download>下载练习 JSON</a></nav>
+  </div>
+</header>
+<main class="column">
+  <article id="cancelled-cycle">
+    <h2>已取消续费，账单显示本期结束</h2>
+    <p>12 月 5 日 18:00 收货。账单显示已取消续费，本期在 12 月 24 日 18:00 结束。商家书面约定的质保截止日是次年 1 月 4 日。按这份账单，交付时还剩多少时间？</p>
+    <details><summary>核对结果</summary><p>按账单记录，从交付到本期结束相差 19 天。1 月 4 日用来判断商家质保。已取消续费的付费计划一般可以用到当前计费周期结束。</p></details>
+  </article>
+  <article id="next-charge">
+    <h2>订阅仍在续费，只显示下次扣费</h2>
+    <p>12 月 5 日收货，账单显示 12 月 27 日为下次扣费日，续费仍开启。原订单写明人工交付，未写质保起算日。应该记录哪些日期？</p>
+    <details><summary>核对结果</summary><p>把 12 月 27 日记为下次扣费日。若要确认停止续订后的使用截止日，从原支付渠道核对取消页面和已付周期。向商家确认书面质保起止，并保存原订单。</p></details>
+  </article>
+  <article id="usage-reset">
+    <h2>只看到用量重置日期</h2>
+    <p>用量页显示 12 月 8 日重置。商家页面写质保一个月，当前查不到付费周期。哪些问题还需要核对？</p>
+    <details><summary>核对结果</summary><p>12 月 8 日是该用量周期的重置时间。先在网页订阅的账单页或原应用商店查本期费用和周期。仍看不到到期日时，用原购买订单向商家核对订阅到期和质保起算。</p></details>
+  </article>
+  <article>
+    <h2>去原始页面核对</h2>
+    <p class="links"><a href="https://support.claude.com/zh-CN/articles/8325618">Claude 中文账单说明</a><a href="https://support.claude.com/zh-CN/articles/8325617">Claude 中文取消订阅说明</a><a href="https://ultralinktls.cn/GGOD/guide/claude-pro-max-buying#paid-period-and-warranty">查看购买和质保核对方法</a></p>
+  </article>
+</main>
+<footer class="column"><p>由 G神商城运营方整理，练习为虚构示例。实际账单和售后条件按相应原始页面核对。</p></footer>
+</body>
+</html>
