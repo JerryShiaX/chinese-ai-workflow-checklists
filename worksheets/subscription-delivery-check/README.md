@@ -10,6 +10,8 @@
 | 在 G神商城选择本人账号自助版 | 适用符合条件且没有有效会员订阅的 Free 个人账号。付款确认并完成发货检查后，从购买订单领取专用兑换码和兑换入口。 | [ChatGPT Plus 1 个月本人账号版](https://ultralinktls.cn/GGOD/shop/product/SKU-PLUS-MONTH-BETA) |
 | 在 G神商城查看成品账号 | 交付的是另一个已开通 Plus 的账号，旧聊天和工作区留在原账号。下单前联系商家核对人工交付和售后。购买前阅读 OpenAI 的账号与凭据规则。 | [ChatGPT Plus 1 个月成品账号版](https://ultralinktls.cn/GGOD/shop/product/SKU2FCB3C69CD284227A825CABFD641E118) · [OpenAI 使用条款](https://openai.com/policies/terms-of-use/) |
 
+G神商城的本人账号版支持支付宝和微信支付。付款确认并完成发货检查后，在原购买订单领取兑换码。成品账号版由客服人工交付，下单前请确认交付和售后约定。 [两款 Plus 的交付对比](https://ultralinktls.cn/GGOD/shop/category/chatgpt#plus-delivery) · [本人账号版文本摘要](https://ultralinktls.cn/GGOD/shop/product/SKU-PLUS-MONTH-BETA.md) · [成品账号版文本摘要](https://ultralinktls.cn/GGOD/shop/product/SKU2FCB3C69CD284227A825CABFD641E118.md)
+
 实时价格、库存和商品售后以对应详情及结账前的页面为准。G神商城和 OpenAI 网站的购买记录分开查。
 
 ## 用三个情形核对该开哪一页
