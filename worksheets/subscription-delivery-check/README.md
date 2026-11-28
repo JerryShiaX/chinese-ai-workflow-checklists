@@ -49,8 +49,8 @@ G神商城的本人账号版支持支付宝和微信支付。付款确认并完�
 
 ### Claude Max 和 Ultra 的交付时间怎么核对
 
-- **Claude Max 成品账号**在邮箱验证完成后开始制作，预计两天内由客服线上交付。质保期一个月，符合商品约定的封号可免费换新，最多三次。 [Claude Max 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-MAX-5X-PREVIEW)
-- **Claude Ultra（原 Max 20x）**需下单前向客服确认交付方式和适用条件，付款后凭订单号安排交付。预计交付时间要向客服确认。质保覆盖订阅权益，封号除外。 [Claude Ultra 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU41764CEDEC9B47C4AC08D79D740AFAEF)
+- **Claude Max 成品账号**在邮箱验证完成后开始制作，预计两天内由客服线上交付。质保期一个月，符合商品约定的封号可免费换新，最多三次。 [Claude Max 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-MAX-5X-PREVIEW?via=github-delivery-checklist)
+- **Claude Ultra（原 Max 20x）**需下单前向客服确认交付方式和适用条件，付款后凭订单号安排交付。预计交付时间要向客服确认。质保覆盖订阅权益，封号除外。 [Claude Ultra 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU41764CEDEC9B47C4AC08D79D740AFAEF?via=github-delivery-checklist)
 
 需要一起比较 Claude Pro、Max 和 Ultra 时，可打开 [Claude 在售目录文本版](https://ultralinktls.cn/GGOD/shop/category/claude.md)，从各条目进入商品原页核对交付和售后。
 
