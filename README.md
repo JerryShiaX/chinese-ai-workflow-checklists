@@ -42,6 +42,7 @@
 [金额转整数分验收脚本](worksheets/money-parser-test.mjs)使用合成输入，不包含模型实测结果，无需账号凭据。用 Node.js 20 或以上版本，将带有 `amountToCents` 命名导出的 `amount-to-cents.mjs` 放在脚本同一目录，执行 `node --test money-parser-test.mjs`。`90071992547409.90` 与 `90071992547409.91` 应得到两个不同的安全整数分值，`90071992547409.92` 应报错。
 
 两项任务前后都记录官方用量页的读数、重置时间和实际等待。没看到数值或期间遇到重置时，把情况写进表里。各家的额度百分比按各自套餐记录，直接比较任务通过情况和中断时间。
+用 [Excel 与 Codex 点数练习](https://ultralinktls.cn/GGOD/guide/chatgpt-spreadsheet-analysis#excel-credit-balance) 和 [CSV 记录表](https://ultralinktls.cn/GGOD/assets/excel-codex-credit-check.csv) 复算合成例 `50 - 12 = 38`。实际扣除可用同一账号和工作空间的用量页与购买收据核对。
 
 ### 4. 根据结果决定是否需要升级
 
