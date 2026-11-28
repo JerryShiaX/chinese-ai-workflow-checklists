@@ -14,6 +14,14 @@ G神商城的本人账号版支持支付宝和微信支付。付款确认并完�
 
 实时价格、库存和商品售后以对应详情及结账前的页面为准。G神商城和 OpenAI 网站的购买记录分开查。
 
+## OpenAI 礼品卡存入余额后，去哪确认 Plus
+
+官方礼品卡在美国购买和兑换，兑换时须满足美国所在地和美元账号的条件。兑换后的美元金额在同一个 ChatGPT 账号的「设置 → 账单」核对。网页结账显示符合条件的 Plus 选项时，再确认总价、余额抵扣和今日应付金额。已有 Apple 或 Google 账单的订阅继续在原购买渠道管理。
+
+用虚拟数字核对一次。结账含税总额 22.40 美元，页面显示抵扣余额 15.00 美元，剩余应付 7.40 美元。部分结账流程仍可能要求备用付款方式。G神商城自动发码商品的专用兑换码在商城购买订单查询，按所购商品说明办理。
+
+[OpenAI 礼品卡资格](https://help.openai.com/zh-hans-cn/articles/20001491-buying-and-redeeming-openai-gift-cards) · [OpenAI 钱包结账及抵扣说明](https://help.openai.com/zh-hans-cn/articles/20001508-using-your-chatgpt-balance) · [购买渠道与两类码的查询入口](https://ultralinktls.cn/GGOD/guide/how-to-subscribe#gift-card)
+
 ## 用三个情形核对该开哪一页
 
 | 遇到的情况 | 下一步 |
