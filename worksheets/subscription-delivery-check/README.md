@@ -20,7 +20,7 @@
 | 买的是成品账号，订单显示等待人工交付 | 保留购买订单号，按商品页的交付约定联系 G神客服。原账号不会因为这笔订单变成 Plus。 |
 | 已经开通，但想查官方账单或关掉续费 | 登录实际开通的同一账号，回到本次真实扣费平台。官网发票、App Store 收据和 Google Play 订单从各自的平台查询。 |
 
-[打开 G神「我的订单」](https://ultralinktls.cn/GGOD/order) · [核对 G神交付和售后](https://ultralinktls.cn/GGOD/guide/shop-orders-and-support) · [OpenAI 官方发票说明](https://help.openai.com/en/articles/12356340-finding-past-chatgpt-invoices)
+[打开 G神「我的订单」](https://ultralinktls.cn/GGOD/order) · [核对 G神交付和售后](https://ultralinktls.cn/GGOD/guide/shop-orders-and-support?via=github-delivery-checklist) · [OpenAI 官方发票说明](https://help.openai.com/en/articles/12356340-finding-past-chatgpt-invoices)
 
 查问题时记下商品、支付时间和页面显示的交付状态。给客服订单号即可开始核查。账号密码、验证码和完整 Session 请勿填到问卷、文章评论或客服聊天。
 
