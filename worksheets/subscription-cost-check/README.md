@@ -12,4 +12,15 @@
 
 [下载输入和预期结果](examples.json) · [在计算器复算](https://ultralinktls.cn/GGOD/guide/cost-calculator)
 
-本练习由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI 无官方隶属关系。
+## 已付款才发现公司抬头有误
+
+假设公司要求抬头和税号与报销系统一致。上月的 ChatGPT Plus 与 Claude Pro 都通过各自官网购买，两份已付发票都写成了个人姓名。先分别保存原发票、付款渠道和需要更正的字段，再判断旧票是否能处理。
+
+- **ChatGPT Plus。** 编辑账单信息会用于以后开具的发票。旧发票准备发票号、当前信息及申请更正的内容，从 OpenAI 帮助中心向支持团队提出审核。能否重开要等审核结果。
+- **Claude Pro。** 进入账单设置编辑付款方式，为以后开具的发票指定公司名称。已付发票无法修改或重开。可携原发票与支付记录向财务核对报销要求。
+
+下次购买前，请让财务确认可接受的凭证以及必须填写的字段，再到实际结账渠道检查。App 内购从原应用商店查收据，独立商城的购买记录从原商城订单查。
+
+[OpenAI 账单更正规则](https://help.openai.com/en/articles/9038389-updating-billing-information-tax-id-and-vat-id) · [Anthropic 付费套餐账单规则](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) · [中国用户订阅费用和凭证核对清单](https://ultralinktls.cn/GGOD/guide/pricing-checklist#invoice-correction)
+
+本练习由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI 或 Anthropic 无官方隶属关系。
