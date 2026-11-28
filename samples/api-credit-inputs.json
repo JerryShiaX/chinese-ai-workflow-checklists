@@ -1,0 +1,31 @@
+{
+  "synthetic": true,
+  "rulesCheckedOn": "2026-11-28",
+  "cases": [
+    {
+      "id": "waiting",
+      "plan": "Pro 200",
+      "paidSubscriptionStartedAt": "2026-11-22T20:00:00+08:00",
+      "checkedAt": "2026-11-29T11:59:00Z",
+      "minimumPaidDays": 7
+    },
+    {
+      "id": "seats",
+      "cycle": "monthly",
+      "currency": "USD",
+      "paidStandardSeats": 10,
+      "paidPremiumSeats": 4,
+      "standardCreditsPerSeat": "20.00",
+      "premiumCreditsPerSeat": "100.00",
+      "workspaceCycleCap": "500.00"
+    },
+    {
+      "id": "charged",
+      "sameApiOrganizationAndBillingPeriod": true,
+      "currency": "USD",
+      "usageCost": "15.75",
+      "promotionalCreditsApplied": "15.75",
+      "amountCollectedOnApiBill": "0.00"
+    }
+  ]
+}

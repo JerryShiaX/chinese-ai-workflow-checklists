@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT Pro 和 Business 的 API 积分到账与实扣练习</title>
+<meta name="description" content="三道公开合成练习。换算七天等待期，复核 Business 月付工作区的积分上限，再用 API 积分记录和账单分清用量成本与实际扣款。">
+<link rel="canonical" href="https://jerryshiax.github.io/chinese-ai-workflow-checklists/api-credit-check/">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LearningResource",
+  "name":"ChatGPT Pro 和 Business 的 API 积分到账与实扣练习",
+  "url":"https://jerryshiax.github.io/chinese-ai-workflow-checklists/api-credit-check/",
+  "inLanguage":"zh-CN",
+  "isAccessibleForFree":true,
+  "datePublished":"2026-11-28",
+  "dateModified":"2026-11-28",
+  "author":{"@type":"Organization","name":"G神指南编辑","url":"https://ultralinktls.cn/GGOD/guide/service"}
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="column">
+    <h1>ChatGPT Pro 和 Business 的 API 积分到账与实扣练习</h1>
+    <p>三组都是合成记录。先算资格和额度，再从各自的账单找依据。</p>
+    <nav aria-label="练习目录">
+      <a href="../">全部练习</a><a href="#waiting">申领时间</a><a href="#seats">席位额度</a><a href="#charged">实际扣款</a>
+    </nav>
+  </div>
+</header>
+<main class="column">
+  <article id="waiting">
+    <h2>跨时区怎样数满七天</h2>
+    <p>合格付费 Pro 200 于北京时间 11 月 22 日 20:00 生效。现在是 11 月 29 日 11:59 UTC。七天满了吗？到账还要查哪一页？</p>
+    <details><summary>对照申领时间</summary><p>起始时间是 11 月 22 日 12:00 UTC，满七天在 11 月 29 日 12:00 UTC，此时还差 1 分钟。满七天后依然要实际申领，再到接收 API 组织的 Billing → Credit grants 核对。改过套餐时，以合格订阅经扣费渠道核实的生效时间为准。</p></details>
+  </article>
+  <article id="seats">
+    <h2>Business 席位合计超过月度上限</h2>
+    <p>某个月付工作区有 10 个付费 Standard 席位和 4 个付费 Premium 席位。按 20 美元和 100 美元的席位规则，这个完整月份最多发多少 API 积分？</p>
+    <details><summary>复算工作区额度</summary><p>10 × 20 + 4 × 100 = 600 美元。在这组完整月度记录中按工作区 500 美元上限取值，结果为 500 美元。首次申领显示的金额还取决于账期剩余时长。</p></details>
+  </article>
+  <article id="charged">
+    <h2>API 用量显示 15.75 美元，实际扣了多少</h2>
+    <p>同一个 API 组织、同一个结算周期的记录显示，用量成本 15.75 美元，已用促销积分 15.75 美元，账单显示实际收款 0 美元。哪个数字能确认 API 实扣金额？</p>
+    <details><summary>找出实际收款字段</summary><p>这组记录的 API 账单显示实际收款 0 美元。用量记录用来核对计费活动，积分记录用来核对抵扣，查实扣要看同组织、同账期的 API 账单。ChatGPT 订阅付款继续在当时的扣费渠道查。</p></details>
+    <p class="links"><a href="../samples/api-credit-inputs.json" download>下载三组账单练习 JSON</a></p>
+  </article>
+  <article id="references">
+    <h2>查看规则原文</h2>
+    <p>按 2026 年 11 月 28 日核对的规则编题。核对自己的记录时，用账单、订阅和实际到账状态确认。</p>
+    <p class="links"><a href="https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions">OpenAI 申领规则</a><a href="https://developers.openai.com/api/docs/guides/chatgpt-api-credits">OpenAI 开发者指南</a><a href="https://ultralinktls.cn/GGOD/guide/subscription-vs-api#api-subscription-benefit">G神中文账单核对指南</a></p>
+  </article>
+</main>
+<footer class="column">
+  <p>由 G神指南编辑整理。日期、席位和账单均为合成，不连接真实账号。</p>
+  <a href="https://github.com/JerryShiaX/chinese-ai-workflow-checklists/blob/main/worksheets/subscription-delivery-check/api-credit-check.md">看另一组三题和参考答案</a>
+</footer>
+</body>
+</html>
