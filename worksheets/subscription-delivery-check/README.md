@@ -54,6 +54,15 @@ G神商城的本人账号版支持支付宝和微信支付。付款确认并完�
 
 需要一起比较 Claude Pro、Max 和 Ultra 时，可打开 [Claude 在售目录文本版](https://ultralinktls.cn/GGOD/shop/category/claude.md)，从各条目进入商品原页核对交付和售后。
 
+## 同时在比较 Grok 14 天和一个月成品账号时怎么核对
+
+如果自己的 Grok 或 X 订阅还在续费，先用原购买账号查账单。网页订阅回原网站，应用内订阅到原 Apple 或 Google Play 购买记录核对。G神商城独立经营，下列两款商品由客服人工交付另一个账号。商城的付款与交付用本次购买订单号核对，原订阅的下次扣款按原渠道查。
+
+- [Grok 14 天成品账号原页](https://ultralinktls.cn/GGOD/shop/product/SKU9E08843AD7A14F8E9512E2F2027F35DA) 标称 14 天，实际剩余有效期最多浮动 3 天。
+- [Grok 一个月成品账号原页](https://ultralinktls.cn/GGOD/shop/product/SKUC82456833A09436F8F926659F1199A40) 标称订阅周期为一个月，交付时的剩余有效期请在下单前向商城确认。
+
+[xAI 官方 Grok 账号与账单帮助](https://docs.x.ai/grok/faq) · [G神 Grok 账号、账单与交付核对](https://ultralinktls.cn/GGOD/guide/grok-subscription-and-delivery)
+
 ## 已有 Plus，要升级 Pro 时怎么核对
 
 下面两个情形使用虚拟日期。用于演练从哪份凭据确认生效时间、原续费渠道和待处理事项。
