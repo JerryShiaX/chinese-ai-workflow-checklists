@@ -92,6 +92,7 @@ Free 和 Plus 的工具可用性、用量和选项以账号实际显示为准。
 
 本手册由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI、Anthropic 无官方隶属关系。以下是运营方的公开页面，可在付款前核对实际商品与售后。
 
-- [ChatGPT Plus 1 个月](https://ultralinktls.cn/GGOD/shop/product/SKU-PLUS-MONTH-BETA)适用于符合条件的本人账号。付款后自动发放兑换码。
+- [ChatGPT Plus 1 个月本人账号自助直充](https://ultralinktls.cn/GGOD/shop/product/SKU-PLUS-MONTH-BETA)适用于符合商品条件且没有有效订阅的本人 Free 个人账号。商城订单一次性付款，付款确认并完成发货检查后可在原订单领取兑换码及兑换入口，再回到本人账号核对 Plus 是否生效。
+- [ChatGPT Plus 1 个月成品账号](https://ultralinktls.cn/GGOD/shop/product/SKU2FCB3C69CD284227A825CABFD641E118)由客服人工交付。下单前请确认交付条件，付款后凭原购买订单号联系 G神客服，领取另一个已开通 Plus 的账号。
 - [Claude Pro 成品账号](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-PRO-PREVIEW)由人工交付。下单前联系商家确认交付条件。
 - [商城目录](https://ultralinktls.cn/GGOD/shop)列出在售商品。[订单与售后说明](https://ultralinktls.cn/GGOD/guide/shop-orders-and-support)说明查询方式，以及自动发货和人工发货适用的不同售后约定。
