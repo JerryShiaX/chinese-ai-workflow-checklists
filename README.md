@@ -72,7 +72,7 @@ Rev B 第 17 页明确替代 Rev A。ARC-40 的现行包装为每箱 10 件。�
 
 运费和最早发货日期仍待确认。英文可写「Freight and the earliest shipping date are pending confirmation.」
 
-[下载美元报价练习（CSV）](https://ultralinktls.cn/GGOD/assets/export-quote-trial.csv) · [英文规格摘录、提示词与验收表](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-export-quote#quote-input)
+[下载美元报价练习（CSV）](https://ultralinktls.cn/GGOD/assets/export-quote-trial.csv) · [旧版 Rev A 原第 8 页（PDF）](https://ultralinktls.cn/GGOD/assets/export-quote-spec-rev-a.pdf) · [现行 Rev B 原第 17 页（PDF）](https://ultralinktls.cn/GGOD/assets/export-quote-spec-rev-b.pdf) · [提示词与验收表](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-export-quote#quote-input)
 
 ## 用三个文件复用项目周报
 
