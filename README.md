@@ -68,7 +68,7 @@
 
 ## 同一份 PDF 有文字，为什么图表读不到
 
-分别在新对话里上传两页合成 PDF 与第 2 页原图。核对第 1 页的校验码，再核对第 2 页的标签、数字和单位。把项目资料、聊天附件和单独图片的结果分开记，先用实际能通过验收的入口处理任务。 [下载两页 PDF](https://ultralinktls.cn/GGOD/assets/pdf-reading-check.pdf) · [下载第 2 页原图](https://ultralinktls.cn/GGOD/assets/pdf-reading-check-chart.png) · [打开参考答案表（CSV）](worksheets/pdf-chart-reference.csv) · [完整排查步骤](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart)
+分别在新对话里上传两页合成 PDF 与第 2 页原图。核对第 1 页的校验码，再核对第 2 页的标签、数字和单位。把项目资料、聊天附件和单独图片的结果分开记，先用实际能通过验收的入口处理任务。 [下载两页 PDF](worksheets/pdf-reading-check.pdf) · [下载第 2 页原图](worksheets/pdf-reading-check-chart.png) · [打开参考答案表（CSV）](worksheets/pdf-chart-reference.csv) · [完整排查步骤](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart)
 
 ## ChatGPT Plus 商品与订单核对
 
