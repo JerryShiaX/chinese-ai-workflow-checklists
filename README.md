@@ -52,6 +52,12 @@
 
 验收时核对样品预计 **11 月 23 日**到，标明本周证据 v3。**11 月 20 日**属于作废安排，展位仍待确认。用实际生成的文件名和版本核对引用。[完整练习](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-projects#three-versioned-inputs)
 
+## ChatGPT Plus 人民币实付怎么算
+
+用三道算例核对外币账单、人民币入账和外币尾数取整。练习里的金额、税费、汇率和第二份报价均为合成数据。每道题都比较两份报价的实付总额。
+
+[三道题与逐步答案](worksheets/subscription-cost-check/README.md) · [可下载的输入和预期结果](worksheets/subscription-cost-check/examples.json) · [在线费用计算器](https://ultralinktls.cn/GGOD/guide/cost-calculator)
+
 ## 官方参考
 
 截至 2026 年 11 月 28 日，OpenAI 公告称 Plus、Pro 和 Business 将从 12 月起共享 ChatGPT 与 Codex 用量，部分账号可能提前看到变化。Instant 聊天不计入这项共享额度，实际读数在账号的「设置 → 用量」核对。 [OpenAI 用量说明](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
@@ -62,4 +68,8 @@ Free 和 Plus 的工具可用性、用量和选项以账号实际显示为准。
 
 ## 编写者
 
-本手册由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI、Anthropic 无官方隶属关系。完成试用、确实需要升级时，可以查看[ChatGPT Plus 一个月的账号与交付方式](https://ultralinktls.cn/GGOD/guide/how-to-subscribe#redeem)，核对选购的商品和付款后会收到什么。
+本手册由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI、Anthropic 无官方隶属关系。以下是运营方的公开页面，可在付款前核对实际商品与售后。
+
+- [ChatGPT Plus 1 个月](https://ultralinktls.cn/GGOD/shop/product/SKU-PLUS-MONTH-BETA)适用于符合条件的本人账号。付款后自动发放兑换码。
+- [Claude Pro 成品账号](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-PRO-PREVIEW)由人工交付。下单前联系商家确认交付条件。
+- [商城目录](https://ultralinktls.cn/GGOD/shop)列出在售商品。[订单与售后说明](https://ultralinktls.cn/GGOD/guide/shop-orders-and-support)说明查询方式，以及自动发货和人工发货适用的不同售后约定。
