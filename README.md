@@ -64,6 +64,16 @@
 
 两次各用 5 分钟，使用相同输入和返工条件。只记录实际运行的数据。额度够用且邮件稳定通过时，先保留现有套餐。若最常见的差错是沿用旧数字或擅自承诺发货，先调整提示和复核流程。
 
+## 外贸报价里的英文规格冲突怎么查
+
+用同一封合成询盘练三步。先复算美元报价，再从两份英文包装规格找适用版本和页码，最后写一封只引用已确认信息的英文跟进邮件。
+
+Rev B 第 17 页明确替代 Rev A。ARC-40 的现行包装为每箱 10 件。逐行复核后，总件数是 24＋18＋10＝52 件，货品小计是 306.70 USD。用旧版每箱 8 件会算成 50 件、290.90 USD。
+
+运费和最早发货日期仍待确认。英文可写「Freight and the earliest shipping date are pending confirmation.」
+
+[下载美元报价练习（CSV）](https://ultralinktls.cn/GGOD/assets/export-quote-trial.csv) · [英文规格摘录、提示词与验收表](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-export-quote#quote-input)
+
 ## 用三个文件复用项目周报
 
 这组展会筹备材料是合成示例。把[项目指令 v2](worksheets/weekly-project-report/project-rules-v2.txt)作为固定要求，把[本周证据 v3](worksheets/weekly-project-report/current-evidence-v3.txt)和[上周已审稿 v1](worksheets/weekly-project-report/last-week-approved-v1.txt)加入项目资料。新开对话，先让模型列出实际读到的文件、日期与冲突，再按进展、风险和下步生成周报。
