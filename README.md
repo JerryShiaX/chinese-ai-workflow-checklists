@@ -46,6 +46,12 @@
 
 两次各用 5 分钟，使用相同输入和返工条件。只记录实际运行的数据。额度够用且邮件稳定通过时，先保留现有套餐。若最常见的差错是沿用旧数字或擅自承诺发货，先调整提示和复核流程。
 
+## 用三个文件复用项目周报
+
+这组展会筹备材料是合成示例。把[项目指令 v2](worksheets/weekly-project-report/project-rules-v2.txt)作为固定要求，把[本周证据 v3](worksheets/weekly-project-report/current-evidence-v3.txt)和[上周已审稿 v1](worksheets/weekly-project-report/last-week-approved-v1.txt)加入项目资料。新开对话，先让模型列出实际读到的文件、日期与冲突，再按进展、风险和下步生成周报。
+
+验收时核对样品预计 **11 月 23 日**到，标明本周证据 v3。**11 月 20 日**属于作废安排，展位仍待确认。用实际生成的文件名和版本核对引用。[完整练习](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-projects#three-versioned-inputs)
+
 ## 官方参考
 
 截至 2026 年 11 月 28 日，OpenAI 公告称 Plus、Pro 和 Business 将从 12 月起共享 ChatGPT 与 Codex 用量，部分账号可能提前看到变化。Instant 聊天不计入这项共享额度，实际读数在账号的「设置 → 用量」核对。 [OpenAI 用量说明](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
