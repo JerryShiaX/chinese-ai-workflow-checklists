@@ -1,6 +1,6 @@
 # ChatGPT Plus 一个月怎么选和查单
 
-这份核对表适合先用 Free 做过试用、决定只购买一个月的人。保留当前账号时，先确认现有订阅和续费状态。购买单独账号时，先弄清账号归属、交付和售后。手册由 G神数字商品商城运营方编写，商城独立经营，与 OpenAI、Anthropic 无官方隶属或授权合作关系。
+这份核对表适合先用 Free 做过试用、决定只购买一个月的人。保留当前账号时，先确认现有订阅和续费状态。购买单独账号时，先弄清账号归属、交付和售后。手册由 G神数字商品商城运营方编写，商城独立经营，与 OpenAI、Anthropic、Google 无官方隶属或授权合作关系。
 
 ## 付款前核对商品
 
@@ -62,6 +62,18 @@ G神商城的本人账号版支持支付宝和微信支付。付款确认并完�
 - [Grok 一个月成品账号原页](https://ultralinktls.cn/GGOD/shop/product/SKUC82456833A09436F8F926659F1199A40) 标称订阅周期为一个月，交付时的剩余有效期请在下单前向商城确认。
 
 [xAI 官方 Grok 账号与账单帮助](https://docs.x.ai/grok/faq) · [G神 Grok 账号、账单与交付核对](https://ultralinktls.cn/GGOD/guide/grok-subscription-and-delivery)
+
+## Gemini Ultra 家庭组邀请与 30 天席位怎么核对
+
+用三个虚拟情形练习。先在准备入组的个人 Google 账号里查家庭组状态。若考虑购买 G神商城的 Google AI Ultra 5x 家庭组席位，再核对商品约定的 30 天权益从何时起算。邀请有效期由 Google 规定，席位起算时间向商城确认。
+
+| 情形 | 可以确认什么 | 下一步 |
+| --- | --- | --- |
+| 12 月 1 日发出邀请，12 月 17 日打开时显示过期 | 已超过 Google 规定的两周。仅凭发出日期无法推算这笔订单的权益结束时间。 | 联系发出邀请的管理员核查重发。商城订单可用订单号联系商家确认权益起算日。 |
+| 收到邀请的邮箱是 A，浏览器当时登录的是 B，再点开显示已使用 | Google 的邀请链接只能使用一次。需要查看两个账号才能确认哪个账号入了组。 | 分别查看 A、B 的家人群组状态。凭原订单核对目标账号及后续安排，保留邀请链接以供自己查阅。 |
+| 准备入组的账号管理着另一个家人群组，或处于受监督状态 | Google 限制这两类账号直接退出。 | 付款前按官方角色说明确认资格，保留现有家庭共享设置。 |
+
+[Google 家人群组规则与邀请排查](https://support.google.com/families/answer/6317858?hl=zh-Hans) · [G神整理的邀请核对步骤](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#invitation-check) · [G神商城家庭组席位商品原页](https://ultralinktls.cn/GGOD/shop/product/SKUEFF514E78A414BF89BE1CBE00FB4BC5C)
 
 ## 已有 Plus，要升级 Pro 时怎么核对
 
