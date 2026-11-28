@@ -66,6 +66,10 @@
 
 分别在新对话里上传两页合成 PDF 与第 2 页原图。核对第 1 页的校验码，再核对第 2 页的标签、数字和单位。把项目资料、聊天附件和单独图片的结果分开记，先用实际能通过验收的入口处理任务。 [下载两页 PDF](https://ultralinktls.cn/GGOD/assets/pdf-reading-check.pdf) · [下载第 2 页原图](https://ultralinktls.cn/GGOD/assets/pdf-reading-check-chart.png) · [完整排查与参考答案](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart)
 
+## ChatGPT Plus 商品与订单核对
+
+先区分账号归属，再核对交付方式。用三个例子找出应查看的商城订单、人工交付或官方账单入口。 [ChatGPT Plus 商品、发码和查单核对表](worksheets/subscription-delivery-check/README.md)
+
 ## 官方参考
 
 截至 2026 年 11 月 28 日，OpenAI 公告称 Plus、Pro 和 Business 将从 12 月起共享 ChatGPT 与 Codex 用量，部分账号可能提前看到变化。Instant 聊天不计入这项共享额度，实际读数在账号的「设置 → 用量」核对。 [OpenAI 用量说明](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
