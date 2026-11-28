@@ -7,7 +7,7 @@
 | 要做的事 | 先核对什么 | 原始页面 |
 | --- | --- | --- |
 | 给自己正在用的账号开通 Plus | 登录自己要开通的 ChatGPT 账号。先核对官网和 App 的购买选项、旧订阅是否仍有效，以及实际扣费平台。 | [ChatGPT Plus 官方说明](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) · [G神购买渠道说明](https://ultralinktls.cn/GGOD/guide/how-to-subscribe) |
-| 在 G神商城选择本人账号自助版 | 适用符合条件且没有有效会员订阅的 Free 个人账号。付款确认并完成发货检查后，从购买订单领取专用兑换码和兑换入口。 | [ChatGPT Plus 1 个月本人账号版](https://ultralinktls.cn/GGOD/shop/product/SKU-PLUS-MONTH-BETA) |
+| 在 G神商城选择本人账号自助直充 | 适用符合条件且没有有效会员订阅的 Free 个人账号。付款确认并完成发货检查后，从购买订单领取专用兑换码和兑换入口。 | [ChatGPT Plus 1 个月本人账号自助直充](https://ultralinktls.cn/GGOD/shop/product/SKU-PLUS-MONTH-BETA?via=github-delivery-checklist) |
 | 在 G神商城查看成品账号 | 交付的是另一个已开通 Plus 的账号，旧聊天和工作区留在原账号。下单前联系商家核对人工交付和售后。购买前阅读 OpenAI 的账号与凭据规则。 | [ChatGPT Plus 1 个月成品账号版](https://ultralinktls.cn/GGOD/shop/product/SKU2FCB3C69CD284227A825CABFD641E118) · [OpenAI 使用条款](https://openai.com/policies/terms-of-use/) |
 
 G神商城的本人账号版支持支付宝和微信支付。付款确认并完成发货检查后，在原购买订单领取兑换码。成品账号版由客服人工交付，下单前请确认交付和售后约定。 [两款 Plus 的交付对比](https://ultralinktls.cn/GGOD/shop/category/chatgpt#plus-delivery) · [本人账号版文本摘要](https://ultralinktls.cn/GGOD/shop/product/SKU-PLUS-MONTH-BETA.md) · [成品账号版文本摘要](https://ultralinktls.cn/GGOD/shop/product/SKU2FCB3C69CD284227A825CABFD641E118.md)
@@ -44,7 +44,7 @@ G神商城的本人账号版支持支付宝和微信支付。付款确认并完�
 
 | 要确认的事 | 看哪份记录 |
 | --- | --- |
-| 商城订单付款后会收到什么 | G神这款 Claude Pro 商品交付单独的成品账号，由客服人工办理。付款前先向商家确认交付时间，并在商品原页核对账号和售后约定。 [G神 Claude Pro 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-PRO-PREVIEW) |
+| 商城订单付款后会收到什么 | G神这款 Claude Pro 商品交付单独的成品账号，由客服人工办理。付款前先向商家确认交付时间，并在商品原页核对账号和售后约定。 [G神 Claude Pro 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-PRO-PREVIEW?via=github-delivery-checklist) |
 | 原来自己订的 Claude Pro 何时续费 | 网页购买查原账号的 Claude 账单，App 内购买查原应用商店。结算日期、已付周期和商家约定的质保日期分别记录。 [Anthropic 官方账单说明](https://support.claude.com/zh-CN/articles/8325618) · [用虚拟日期练习核对订阅与质保期限](https://jerryshiax.github.io/chinese-ai-workflow-checklists/claude-period-check/) |
 
 ## 已有 Plus，要升级 Pro 时怎么核对
