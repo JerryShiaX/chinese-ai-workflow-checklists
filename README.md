@@ -39,6 +39,12 @@
 
 两项任务均能验收，典型工作日的用量也够用，可以继续用当前档位。反复因短时额度中断时，先核对重置时间能否覆盖工作安排。若每周用量经常提前用完，再比较更高档位的费用和适用额度。额度还有剩余时，优先排查测试失败、引用错误或返工多的环节。
 
+### 5. 交付前遇到编程额度上限
+
+假设现在是周五 15:00，只剩最后一轮测试，交付截止是 18:00。先记下正常重置时间。若可等到重置，保存修改和未跑完的检查。如果必须立刻继续，分别记录对应账号的付费选项、这次总额和下次重置时间。Codex 的按量额度和付费重置分开看。比如在周五 15:10 购买并在 15:20 第一次发起请求，按 OpenAI 当前规则，自动周重置从 15:20 起算七天。Claude Code 已启用用量积分时，另看余额和月度支出上限，Console 的账单仍分开查。
+
+[两家临时补量与付费重置对照](https://ultralinktls.cn/GGOD/guide/chatgpt-vs-claude-coding#coding-limits) · [OpenAI 付费重置规则](https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets) · [Anthropic 用量积分与月支出规则](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)
+
 ## 客户更新信息后的邮件复核表
 
 用相同两轮材料比较 Free 与 Plus，保留首稿和终稿。先核对更正前后的数量，再确认这次承诺的时间只用于同步核查进度。可把下面的表复制到自己的记录中。 [两轮合成材料、验收规则和参考回信](https://ultralinktls.cn/GGOD/guide/chatgpt-free-vs-plus-trial#task-writing-revision)
