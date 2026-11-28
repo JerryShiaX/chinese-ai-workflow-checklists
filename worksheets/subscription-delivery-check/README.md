@@ -24,4 +24,17 @@
 
 查问题时记下商品、支付时间和页面显示的交付状态。给客服订单号即可开始核查。账号密码、验证码和完整 Session 请勿填到问卷、文章评论或客服聊天。
 
+## 已有 Plus，要升级 Pro 时怎么核对
+
+下面两个情形使用虚拟日期。用于演练从哪份凭据确认生效时间、原续费渠道和待处理事项。
+
+| 看到的两份记录 | 可以确认什么 | 接下来核对什么 |
+| --- | --- | --- |
+| Apple 订阅页显示 Plus 已付款到 12 月 12 日，准备改在 ChatGPT 网页下单 | 原扣费渠道和当前已付周期 | 根据 OpenAI 的跨平台说明，先在原平台取消续费，等已付周期结束再换平台购买。保留取消确认，并登录同一个 ChatGPT 账号核对计划。 |
+| G神的本人账号 Pro 订单显示付款成功、请联系客服，账号页仍显示 Plus | 商城付款状态和官方的当前套餐分别可见，仍要等人工办理 | 凭订单号核对目标档位、办理生效时间、新的续费时间及原订阅余期约定。办理完成后，在原账号复核套餐和实际账单。 |
+
+另外遇到不确定的余期，先把当前到期日、升级后起算时间和是否有抵扣写清楚，再决定是否确认支付。请保留对应结账页面和成交约定。
+
+[OpenAI 当前 Pro 档位与计划变更说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) · [OpenAI 跨平台扣费说明](https://help.openai.com/en/articles/20001043-how-do-i-avoid-being-charged-twice-if-i-subscribe-to-chatgpt-on-ios-android-and-the-web) · [G神商品及本人账号升级约定](https://ultralinktls.cn/GGOD/guide/chatgpt-pro#account)
+
 商品与查询流程核对于 2026 年 11 月 28 日。页面内容发生变化时以对应原始页面为准。

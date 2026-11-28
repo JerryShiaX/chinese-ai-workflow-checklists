@@ -70,7 +70,7 @@
 
 ## ChatGPT Plus 商品与订单核对
 
-先区分账号归属，再核对交付方式。用三个例子找出应查看的商城订单、人工交付或官方账单入口。 [ChatGPT Plus 商品、发码和查单核对表](worksheets/subscription-delivery-check/README.md)
+先区分账号归属，再核对交付方式。用三个例子找出应查看的商城订单、人工交付或官方账单入口。 [ChatGPT Plus 商品、发码和查单核对表](worksheets/subscription-delivery-check/README.md) · [已有 Plus 时的 Pro 升级核对](worksheets/subscription-delivery-check/README.md#已有-plus要升级-pro-时怎么核对)
 
 ## 官方参考
 
