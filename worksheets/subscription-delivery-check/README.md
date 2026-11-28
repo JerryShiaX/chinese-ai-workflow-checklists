@@ -22,6 +22,12 @@ G神商城的本人账号版支持支付宝和微信支付。付款确认并完�
 
 [OpenAI 礼品卡资格](https://help.openai.com/zh-hans-cn/articles/20001491-buying-and-redeeming-openai-gift-cards) · [OpenAI 钱包结账及抵扣说明](https://help.openai.com/zh-hans-cn/articles/20001508-using-your-chatgpt-balance) · [购买渠道与两类码的查询入口](https://ultralinktls.cn/GGOD/guide/how-to-subscribe#gift-card)
 
+## 买之前演练一次旧聊天怎么留
+
+假设你用自己的 Free 账号做了一个写作项目，准备买一个月 Plus。你的任务是下周接着原会话修改全文。先在原账号打开该项目，再从这个账号的升级页核对选项。如果改用另一个本人账号，可以从旧账号导出对话，按官方办法把允许提供的内容放进一段新对话作参考。打开新账号检查时，原聊天列表和项目权限依然属于旧账号。旧账户已有的付费订阅也仍在原账户和原扣费渠道管理。
+
+[OpenAI 导出个人账号数据](https://help.openai.com/en/articles/7260999-how-do-i-export-my-chatgpt-history-and-data) · [OpenAI 跨账号参考旧对话说明](https://help.openai.com/en/articles/9106926-transfer-exported-conversations-between-chatgpt-accounts) · [购买前的聊天、工作区和订阅核对表](https://ultralinktls.cn/GGOD/guide/how-to-subscribe#keep-history)
+
 ## 用三个情形核对该开哪一页
 
 | 遇到的情况 | 下一步 |
