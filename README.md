@@ -62,6 +62,10 @@
 
 用一段[五句合成转录](worksheets/meeting-corrections/meeting-excerpt.txt)测试 ChatGPT 或 Claude 能否区分撤回的外部安排与仍要执行的内部任务。做完后再用[参考记录](worksheets/meeting-corrections/answer-key.txt)检查四组信息。特别核对 12 月 1 日外部发送已撤回，12 月 2 日收齐材料交内部审核仍有效。 [会议纪要指南与入口核对](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-meeting-notes#withdrawn-action)
 
+## 同一份 PDF 有文字，为什么图表读不到
+
+分别在新对话里上传两页合成 PDF 与第 2 页原图。核对第 1 页的校验码，再核对第 2 页的标签、数字和单位。把项目资料、聊天附件和单独图片的结果分开记，先用实际能通过验收的入口处理任务。 [下载两页 PDF](https://ultralinktls.cn/GGOD/assets/pdf-reading-check.pdf) · [下载第 2 页原图](https://ultralinktls.cn/GGOD/assets/pdf-reading-check-chart.png) · [完整排查与参考答案](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart)
+
 ## 官方参考
 
 截至 2026 年 11 月 28 日，OpenAI 公告称 Plus、Pro 和 Business 将从 12 月起共享 ChatGPT 与 Codex 用量，部分账号可能提前看到变化。Instant 聊天不计入这项共享额度，实际读数在账号的「设置 → 用量」核对。 [OpenAI 用量说明](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
