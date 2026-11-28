@@ -2,6 +2,8 @@
 
 用两项可复算的练习判断套餐能否覆盖自己的工作。一项比较 ChatGPT Free 与 Plus 的表格处理，另一项比较 ChatGPT 与 Claude 在同一天处理资料和编程时的结果与用量。示例数据是合成材料，参考答案只用于给本次任务验收。
 
+[打开可下载的浏览版练习](https://jerryshiax.github.io/chinese-ai-workflow-checklists/)，在网页里对照表格、PDF 图表和人民币账单样例。
+
 ## 四步试用
 
 ### 1. 准备同样的输入与条件
