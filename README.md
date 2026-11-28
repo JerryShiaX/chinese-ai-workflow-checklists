@@ -26,6 +26,7 @@
 | 金额范围 | 只统计三行货品，不计税费和运费 |
 
 六项齐全得 6 分通过。比如总数正确但缺换算式，其余均符合，就是 5 分。遇到超时或上传、工具限额，另外记录状态。没有产出时，准确性得分留空。
+在 [Claude 工作簿练习](https://ultralinktls.cn/GGOD/guide/claude-long-documents#claude-sheets-and-excel) 中打开 XLSX，检查合计单元格的公式，再改一个输入核对重算结果。
 
 #### Free 与 Plus 定时提醒验收
 
