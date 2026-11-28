@@ -45,4 +45,4 @@ Free 和 Plus 的工具可用性、用量和选项以账号实际显示为准。
 
 ## 编写者
 
-本手册由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI、Anthropic 无官方隶属关系。如需核对商城的交付方式与订单信息，可查看[购买渠道与交付说明](https://ultralinktls.cn/GGOD/guide/choose-provider)。
+本手册由 G神数字商品商城运营方编写。G神独立运营，与 OpenAI、Anthropic 无官方隶属关系。如需核对商城的交付方式与订单信息，可查看[G神商城的商品与交付说明](https://ultralinktls.cn/GGOD/shop#subscription-info)。
