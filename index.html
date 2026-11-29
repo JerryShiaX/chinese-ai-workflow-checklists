@@ -78,6 +78,15 @@
     <p>如果银行明细显示 145.10 元已含税费和银行手续费，实付就记 145.10 元。另一份同口径报价为 144.95 元时，差额是 0.15 元。只有确实另扣的费用才加一次。</p>
     <details><summary>换算时什么时候取整</summary><p>在练习中先完成外币乘汇率和人民币费用相加，再把合计保留两位小数。核对自己的实际账单时，以银行卡最终入账的每一笔为准。</p></details>
     <p class="links"><a href="samples/cny-cost-examples.json" download>下载三组输入与答案</a><a href="https://ultralinktls.cn/GGOD/guide/cost-calculator">用公开计算器复算</a></p>
+    <section id="cashback-ledger" aria-labelledby="cashback-ledger-title">
+      <h3 id="cashback-ledger-title">返的积分只能抵下个月，先记到哪笔账？</h3>
+      <p>模拟账单。第一期实扣 128.60 元。奖励页面显示等值 8.00 元的积分可以用于符合条件的后续付款，但这笔账单没有返还。下一次订阅应付 142.40 元，假设结账允许抵扣这 8.00 元。</p>
+      <details>
+        <summary>逐笔核对</summary>
+        <p>第一期实扣仍记 128.60 元，积分另外记。下次确实使用后，第二期实扣 134.40 元，两期现金支出共 263.00 元。结账已减掉的 8.00 元无需再次减去。第二期金额还没确认时，先把它记为预估。</p>
+      </details>
+      <p class="links"><a href="https://ultralinktls.cn/GGOD/guide/cost-calculator#discount-or-cashback" referrerpolicy="origin">核对结账折扣、返现和积分的计算区别</a><a href="https://www.paypalobjects.com/marketing/ua/OA/pp-rewards-program-tnc/en-US-080126.pdf">PayPal 美国 Rewards 积分兑换说明</a></p>
+    </section>
     <section id="grok-cursor-billing" aria-labelledby="grok-cursor-billing-title">
       <h3 id="grok-cursor-billing-title">Grok 周额度还有一半，Cursor 里的 Claude 从哪里扣费？</h3>
       <p>合成练习。已开通支持第三方模型的个人 The X Subscription。共享周额度剩余 50%，预付余额 8 美元，本月已付额外用量（Additional Usage）4 美元，月度上限 5 美元。用量记录新增一笔已完成的 Cursor Claude 请求，费用为 1 美元。</p>
