@@ -45,6 +45,14 @@
 两项任务前后都记录官方用量页的读数、重置时间和实际等待。没看到数值或期间遇到重置时，把情况写进表里。各家的额度百分比按各自套餐记录，直接比较任务通过情况和中断时间。
 用 [Excel 与 Codex 点数练习](https://ultralinktls.cn/GGOD/guide/chatgpt-spreadsheet-analysis#excel-credit-balance) 和 [CSV 记录表](https://ultralinktls.cn/GGOD/assets/excel-codex-credit-check.csv) 复算合成例 `50 - 12 = 38`。实际扣除可用同一账号和工作空间的用量页与购买收据核对。
 
+#### 核对电脑休眠期间的实际执行
+
+把同一份[执行校验脚本](worksheets/cloud-task-clock-check.mjs)放进本机和云端的空白练习目录，在有 Node.js 的环境运行 `node cloud-task-clock-check.mjs`。脚本立即输出第一行，之后约每十秒输出一行 UTC 时间与序号，到第六行结束。
+
+等两边都记录首行，再让笔记本休眠并记下休眠、唤醒时间。对照两个环境的原始日志。比如休眠区间为 `08:00:12Z` 至 `08:00:42Z`，云端出现 `08:00:20Z` 就证明那次运行在该时刻有执行。唤醒后才看到输出时，先看日志中的 UTC 时间。缺少落在休眠区间的日志时，无法凭这次采样判定该区间的执行情况。
+
+[完整做法及四种运行方式](https://ultralinktls.cn/GGOD/guide/chatgpt-vs-claude-coding#laptop-sleep-cloud-tasks)
+
 ### 4. 根据结果决定是否需要升级
 
 两项任务均能验收，典型工作日的用量也够用，可以继续用当前档位。反复因短时额度中断时，先核对重置时间能否覆盖工作安排。若每周用量经常提前用完，再比较更高档位的费用和适用额度。额度还有剩余时，优先排查测试失败、引用错误或返工多的环节。
