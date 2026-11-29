@@ -110,4 +110,13 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 
 [OpenAI 当前 Pro 档位与计划变更说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) · [OpenAI 跨平台扣费说明](https://help.openai.com/en/articles/20001043-how-do-i-avoid-being-charged-twice-if-i-subscribe-to-chatgpt-on-ios-android-and-the-web) · [G神商品及本人账号升级约定](https://ultralinktls.cn/GGOD/guide/chatgpt-pro#account)
 
+
+## 收到 Plus 试用邀请，先写下两条时间
+
+这是虚拟结账情形。假设优惠明确显示北京时间 12 月 18 日 09:00 转为付费。按至少提前 24 小时计算，取消截止为 12 月 17 日 09:00。实际操作留出余量，并分别写下「最晚取消时间」和「取消后可用到何时」。只有日期时，先向原扣费平台核对具体时间。
+
+已经付费的普通月订阅，取消续费后通常可以用完整个已付周期。部分 OpenAI 免费优惠会在取消时立即结束。Apple 内购试用请在原付款账号的「订阅」中核对截止时间和取消提示。取消后回原平台确认续订状态。
+
+[OpenAI 试用邀请规则](https://help.openai.com/zh-hans-cn/articles/8381046-chatgpt-promotional-subscriptionsfree-trial-invites-faq) · [Apple 订阅管理说明](https://support.apple.com/zh-cn/118428) · [G神经营方整理的三类取消规则对照](https://ultralinktls.cn/GGOD/guide/renewal#cancel-trial)
+
 商品与查询流程核对于 2026 年 11 月 28 日。页面内容发生变化时以对应原始页面为准。
