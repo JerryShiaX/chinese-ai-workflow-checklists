@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex 和 Claude Code 在电脑休眠时还会跑吗？UTC 日志核对练习</title>
+<meta name="description" content="下载 Node.js 脚本和两份实测本地日志。按 UTC 时间区分暂停期间和恢复边界的记录，再核对自己的本机与云端任务。">
+<link rel="canonical" href="https://jerryshiax.github.io/chinese-ai-workflow-checklists/cloud-task-clock-check/">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LearningResource",
+  "name":"Codex 和 Claude Code 在电脑休眠时还会跑吗？UTC 日志核对练习",
+  "url":"https://jerryshiax.github.io/chinese-ai-workflow-checklists/cloud-task-clock-check/",
+  "inLanguage":"zh-CN",
+  "isAccessibleForFree":true,
+  "datePublished":"2026-11-29",
+  "dateModified":"2026-11-29",
+  "author":{"@type":"Organization","name":"G神指南编辑","url":"https://ultralinktls.cn/GGOD/guide/service"}
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="column">
+    <h1>Codex 和 Claude Code 在电脑休眠时还会跑吗？</h1>
+    <p>用 UTC 日志核对任务在暂停或休眠期间有没有继续输出。先读两份实测本地日志，再把同一脚本用于自己的任务。</p>
+    <nav aria-label="练习目录"><a href="../#cloud-task-clock-check">返回全部练习</a><a href="#local-control">本地对照</a><a href="#repeat">自己核对</a></nav>
+  </div>
+</header>
+<main class="column">
+  <article id="local-control">
+    <h2>两份日志都记了六行，哪份在暂停期间还在输出？</h2>
+    <p>两份日志都在同一台电脑上产生。一个进程持续运行，另一个从 <time datetime="2026-11-29T09:14:34.240Z">09:14:34.240</time> 到 <time datetime="2026-11-29T09:14:58.250Z">09:14:58.250</time> UTC 暂停。这次电脑没有休眠，也没有运行云端任务。</p>
+    <table aria-describedby="boundary-rule">
+      <caption>2026 年 11 月 29 日部分观测记录（UTC）</caption>
+      <thead><tr><th scope="col">进程</th><th scope="col">时间</th><th scope="col">判定</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">连续</th><td><time datetime="2026-11-29T09:14:36.255Z">09:14:36.255</time></td><td>暂停区间内</td></tr>
+        <tr><th scope="row">连续</th><td><time datetime="2026-11-29T09:14:46.260Z">09:14:46.260</time></td><td>暂停区间内</td></tr>
+        <tr><th scope="row">连续</th><td><time datetime="2026-11-29T09:14:56.262Z">09:14:56.262</time></td><td>暂停区间内</td></tr>
+        <tr><th scope="row">暂停</th><td><time datetime="2026-11-29T09:14:58.251Z">09:14:58.251</time></td><td>靠近恢复边界，无法判定</td></tr>
+      </tbody>
+    </table>
+    <p id="boundary-rule">本例在暂停和恢复的两端各留 50 毫秒。暂停进程的第二行在恢复后 1 毫秒，落在边界内，因此不计入暂停期间。连续进程有三行明确落在区间内，暂停进程没有这样的记录。两份日志最终都是六行，单看总行数会漏掉这个区别。</p>
+    <p class="links"><a href="../samples/cloud-task-local-control.txt" download>下载两份实测本地日志（TXT）</a></p>
+  </article>
+  <article id="repeat">
+    <h2>把同一脚本用于自己的本机与云端任务</h2>
+    <ol>
+      <li>确认两个任务各在哪里执行。把脚本放入本机和云端各自的空白练习目录，以 Node.js 运行 <code>node cloud-task-clock-check.mjs</code>。脚本约每 10 秒记录一个序号和 UTC 时间，共六行。</li>
+      <li>等两个环境都写出首行，再记录电脑实际休眠和唤醒的 UTC 时间。两份日志与休眠记录须使用可对照的时钟。跨设备时按时钟偏差和精度留出边界。</li>
+      <li>逐行比对，记录哪些输出明确落在休眠期间。靠近边界的记录单独保留。用自己的任务日志和执行位置核对实际结果。</li>
+    </ol>
+    <p>只阅读本地样例也能完成第一题；需要验证自己的云任务时，再在对应环境运行脚本。</p>
+    <p class="links"><a href="https://ultralinktls.cn/GGOD/assets/cloud-task-clock-check.mjs" referrerpolicy="origin">下载 Node.js 校验脚本</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-vs-claude-coding#laptop-sleep-cloud-tasks" referrerpolicy="origin">核对四种执行方式与账号条件</a></p>
+  </article>
+</main>
+<footer class="column">
+  <p>练习与对照日志由 G神商城运营方整理。样例记录来自同一台电脑的进程对照。</p>
+  <a href="https://github.com/JerryShiaX/chinese-ai-workflow-checklists/blob/27acae702043f2da48ca7a725fc0ae2cc818466f/worksheets/cloud-task-clock-check.mjs">查看脚本的 GitHub 固定版本</a>
+</footer>
+</body>
+</html>

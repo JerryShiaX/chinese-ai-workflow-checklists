@@ -85,14 +85,8 @@
   </article>
   <article id="cloud-task-clock-check" aria-labelledby="cloud-task-clock-check-title">
     <h2 id="cloud-task-clock-check-title">Codex 与 Claude Code 的休眠实验怎么读日志</h2>
-    <p>把同一份脚本放入本机与云端的空白练习目录，用 Node.js 运行 <code>node cloud-task-clock-check.mjs</code>。脚本约每 10 秒写一行 UTC 时间和序号，共六行。等两个环境都记下首行，再记录实际休眠与唤醒时间，对照两份日志。</p>
-    <details>
-      <summary>查看两份本地对照日志</summary>
-      <p>这次在同一台电脑运行两个进程，其中一个从 09:14:34.240 到 09:14:58.250 UTC 暂停。持续运行的进程在这段时间记录了 09:14:36.255、09:14:46.260、09:14:56.262 UTC。暂停的进程在远离两端边界的区间内没有记录。</p>
-      <p>暂停进程的下一行时间是 09:14:58.251 UTC。这个例子在两端各留 50 毫秒，接近暂停或恢复的记录记为无法判定。跨设备时还要考虑时钟偏差。两份日志都输出了六行，只看最终行数无法判定休眠期间是否执行。</p>
-      <p>这里验证的是读取时间戳的方法。两份日志都在本机生成，云端任务的实际结果需用你的任务日志核对。</p>
-    </details>
-    <p class="links"><a href="samples/cloud-task-local-control.txt" download>下载两份实测本地日志（TXT）</a><a href="https://ultralinktls.cn/GGOD/assets/cloud-task-clock-check.mjs" referrerpolicy="origin">下载 Node.js 校验脚本</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-vs-claude-coding#laptop-sleep-cloud-tasks" referrerpolicy="origin">核对四种执行方式与账号条件</a></p>
+    <p>同样输出六行，怎么知道任务在休眠期间有没有继续？对照实测时间戳，再用同一份脚本核对自己的任务。</p>
+    <p class="links"><a href="cloud-task-clock-check/">打开云端任务与本机休眠日志练习</a></p>
   </article>
   <article id="billing">
     <h2>人民币入账已含费用，避免重复加</h2>
