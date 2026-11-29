@@ -26,7 +26,7 @@
   <div class="column">
     <h1>ChatGPT Free 与 Plus 实操练习</h1>
     <p>用同一份材料试两次，再核对结果。表格、PDF 和账单练习的合成资料可以下载。 <a href="https://ultralinktls.cn/GGOD/guide/practice.atom" type="application/atom+xml">订阅 G神 AI 实战（Atom）</a></p>
-    <nav aria-label="练习目录"><a href="#csv">表格复算</a><a href="#pdf">PDF 图表</a><a href="#export-quote-check">外贸报价复核</a><a href="#meeting-text-check">会议文字核对</a><a href="#cloud-task-clock-check">休眠日志</a><a href="#billing">账单换算</a><a href="#merchant-offer-check">商品与交付核对</a><a href="api-credit-check/">API 积分练习</a><a href="claude-period-check/">Claude 订阅日期练习</a></nav>
+    <nav aria-label="练习目录"><a href="#csv">表格复算</a><a href="#study-mode">学习模式</a><a href="#pdf">PDF 图表</a><a href="#export-quote-check">外贸报价复核</a><a href="#meeting-text-check">会议文字核对</a><a href="#cloud-task-clock-check">休眠日志</a><a href="#billing">账单换算</a><a href="#merchant-offer-check">商品与交付核对</a><a href="api-credit-check/">API 积分练习</a><a href="claude-period-check/">Claude 订阅日期练习</a></nav>
   </div>
 </header>
 <main class="column">
@@ -36,6 +36,13 @@
     <p>另一道练习用 Node.js 20 或以上版本验收非负金额转整数分。在自己实现的 <code>amount-to-cents.mjs</code> 中导出 <code>amountToCents</code>，并把该文件和验收脚本放在同一目录。<a href="https://github.com/JerryShiaX/chinese-ai-workflow-checklists/blob/fa7311338881f52781aa2ef5dd21ea54e74e5c59/README.md#user-content-3-%E7%94%A8%E4%B8%80%E6%97%A5%E8%AE%B0%E5%BD%95%E8%A1%A8%E6%AF%94%E8%BE%83%E8%81%8A%E5%A4%A9%E4%B8%8E%E7%BC%96%E7%A8%8B">查看整数分验收步骤与源码</a> · <a href="https://ultralinktls.cn/GGOD/guide/chatgpt-vs-claude-coding#money-parser-exercise">在 G神查看输入规则和预期结果</a></p>
     <details><summary>对照答案</summary><p>三个金额依次为 96.00、120.00 和 −12.00 元，总计 19 件和 204.00 元。三行都要能从换算式复算，合计只含表里的货品。</p></details>
     <p class="links"><a href="samples/plus-trial-quote.csv" download>下载练习 CSV</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-free-vs-plus-trial#task-spreadsheet">看同题比较方法</a></p>
+  </article>
+  <article id="study-mode">
+    <h2>用免费版学习模式练习百分比</h2>
+    <p>登录 ChatGPT 后，在普通聊天或临时聊天里输入 <code>@study</code>，再从候选项中选「学习」。如果你在项目或自定义 GPT 中找不到这个选项，先回到普通聊天。</p>
+    <p>练习题：一张图原宽 80 px，第一次缩小 20%，第二次在当前宽度上放大 20%。请先问我每一步该以哪个宽度为基准，等我作答后再给提示和验算方法。</p>
+    <details><summary>核对步骤</summary><p>缩小后为 80 × 0.8＝64 px，放大后为 64 × 1.2＝76.8 px，比原图窄 3.2 px。两次计算的基准分别是 80 px 和 64 px。</p></details>
+    <p class="links"><a href="https://ultralinktls.cn/GGOD/guide/first-time#study-mode">查看 G神学习模式入口和另一道练习</a><a href="https://help.openai.com/zh-hans-cn/articles/11780217-using-study-mode-in-chatgpt">核对 OpenAI 学习模式说明</a></p>
   </article>
   <article id="pdf">
     <h2>能读 PDF 文字，为什么漏掉图表</h2>
