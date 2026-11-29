@@ -114,6 +114,19 @@ Rev B 第 17 页明确替代 Rev A。ARC-40 的现行包装为每箱 10 件。�
 
 OpenAI 现行说明也适用于在项目聊天或自定义 GPT 对话中直接附 PDF。资料预存为项目文件或 GPT 知识时，内嵌图可能没有纳入。记录实际使用的入口和每轮读数，再判断是否需要改用单独图片。 [OpenAI 官方说明](https://help.openai.com/zh-hans-cn/articles/8555545-uploading-files-and-audio-to-chatgpt) · [四种输入方式对照](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart#official-upload-rules)
 
+### PDF 看起来是 28，为什么复制出来是 82
+
+另一个合成样本把两种读数放在同一个 QA-04 行。PDF 阅读器显示第 2 页，纸面页脚显示 `Printed page 04`。渲染后的原图是 28，可提取的文字层是 82。两边的 QA-03 和 QA-05 分别是 35 和 47，可作为同页对照。
+
+保存 [两页原创练习 PDF](https://ultralinktls.cn/GGOD/assets/pdf-visible-text-layer-check.pdf) 后，可在装有 Poppler 的电脑上执行：
+
+```sh
+pdftotext -f 2 -l 2 -layout pdf-visible-text-layer-check.pdf -
+pdftoppm -f 2 -l 2 -png -r 160 pdf-visible-text-layer-check.pdf rendered-scan
+```
+
+分别在文本结果和第二条命令生成的 PNG 里找 QA-04。向 AI 发出两次相同的读数请求时，首次只附 PDF，另开对话只附 PNG。把模型报告的页码、行编号和来源另列，最后对照人在文件里的核验结果。 [G神经营方的完整核验步骤](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-pdf-chart#scan-vs-ocr-text) · [Adobe OCR 说明](https://helpx.adobe.com/acrobat/desktop/create-documents/scan-documents-to-pdfs/recognize-text.html)
+
 ## ChatGPT Plus 商品与订单核对
 
 先区分账号归属，再核对交付方式。用三个例子找出应查看的商城订单、人工交付或官方账单入口。 [ChatGPT Plus 商品、发码和查单核对表](worksheets/subscription-delivery-check/README.md) · [已有 Plus 时的 Pro 升级核对](worksheets/subscription-delivery-check/README.md#已有-plus要升级-pro-时怎么核对) · [Grok 14 天和一个月的交付与账单核对](worksheets/subscription-delivery-check/README.md#同时在比较-grok-14-天和一个月成品账号时怎么核对)
