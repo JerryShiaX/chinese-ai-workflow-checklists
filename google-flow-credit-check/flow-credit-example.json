@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-29",
+  "basis": "Hypothetical balance using the official desktop Google Flow price list for an eligible account with no subscription",
+  "startingDailyCredits": 50,
+  "steps": [
+    {"model": "Omni Flash 1.2", "resolution": "720p", "seconds": 8, "outputs": 1, "creditsPerOutput": 24, "remainingCredits": 26},
+    {"model": "Veo 3.1 Lite", "resolution": "720p", "seconds": 8, "outputs": 1, "creditsPerOutput": 10, "remainingCredits": 16}
+  ],
+  "alternativeSecondStep": {"outputs": 2, "creditsPerOutput": 10, "remainingCredits": 6},
+  "officialSource": "https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DDesktop&hl=en-GB"
+}
