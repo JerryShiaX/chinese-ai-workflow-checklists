@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claude Pro 到期日、续费日和质保日核对练习</title>
-<meta name="description" content="用三份模拟记录区分 Claude Pro 的本期结束日、下次扣费日、用量重置日和商家质保。可下载练习数据。">
+<meta name="description" content="用模拟记录核对 Claude Pro 的本期结束日、续费、用量重置、商家质保，以及官方礼品遇到网页或手机订阅时的处理。">
 <link rel="canonical" href="https://jerryshiax.github.io/chinese-ai-workflow-checklists/claude-period-check/">
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -13,7 +13,7 @@
   <div class="column">
     <h1>Claude Pro 到期日、续费日和质保日怎么核对</h1>
     <p>先根据当前账号的账单状态判断日期的含义，再从原订单确认交付时间和商家约定。练习使用模拟记录，所有日期均为北京时间。</p>
-    <nav aria-label="练习导航"><a href="../">全部练习</a><a href="../samples/claude-period-examples.json" download>下载练习 JSON</a></nav>
+    <nav aria-label="练习导航"><a href="../">全部练习</a><a href="../samples/claude-period-examples.json" download>下载三道账单日期练习 JSON</a></nav>
   </div>
 </header>
 <main class="column">
@@ -31,6 +31,19 @@
     <h2>只看到用量重置日期</h2>
     <p>用量页显示 12 月 8 日重置。商家页面写质保一个月，当前查不到付费周期。哪些问题还需要核对？</p>
     <details><summary>核对结果</summary><p>12 月 8 日是该用量周期的重置时间。先在网页订阅的账单页或原应用商店查本期费用和周期。仍看不到到期日时，用原购买订单向商家核对订阅到期和质保起算。</p></details>
+  </article>
+  <article id="gift-and-existing-period">
+    <h2>两个人都收到三个月 Claude Pro 礼品，谁需要等到期？</h2>
+    <p>模拟记录。12 月 10 日，两位收礼人各收到一份三个月 Pro 官方礼品。两人的付费期都到 12 月 20 日。一位用手机打开 Claude，付费记录在 Claude 网页账单。另一位在电脑用 Claude，已在 App Store 关闭自动续费。</p>
+    <details>
+      <summary>对照结果</summary>
+      <ul>
+        <li>Claude 网页账单对应网页版 Pro，可在本人网页账号兑换，现有 Pro 按礼品时长延长三个月。兑换后从账号账单核对显示的日期。</li>
+        <li>App Store 付费期仍有效时，等原订阅实际结束后再到 Claude 网页兑换。如果 12 月 20 日后仍有有效订阅，继续从 Apple 的订阅记录核对实际结束日。</li>
+      </ul>
+      <p>核对时记录扣款渠道、已付周期和兑换成功后的新状态。Anthropic 当前暂停销售新礼品，这两份练习礼品假设此前已经收到。</p>
+    </details>
+    <p class="links"><a href="https://support.claude.com/zh-CN/articles/12938695">核对 Anthropic 的网页兑换规则</a><a href="https://ultralinktls.cn/GGOD/guide/claude-pro-max-buying#gift-subscription" referrerpolicy="origin">查看 G神指南的账号与扣款渠道对照</a></p>
   </article>
   <article>
     <h2>去原始页面核对</h2>
