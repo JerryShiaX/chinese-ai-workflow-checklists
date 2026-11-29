@@ -124,4 +124,5 @@ Free 和 Plus 的工具可用性、用量和选项以账号实际显示为准。
 - [ChatGPT Plus 1 个月成品账号](https://ultralinktls.cn/GGOD/shop/product/SKU2FCB3C69CD284227A825CABFD641E118)由客服人工交付。下单前请确认交付条件，付款后凭原购买订单号联系 G神客服，领取另一个已开通 Plus 的账号。
 - [Claude Pro 成品账号](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-PRO-PREVIEW)由人工交付。下单前联系商家确认交付条件。
 - [商城目录](https://ultralinktls.cn/GGOD/shop)与[商品清单（文本）](https://ultralinktls.cn/GGOD/shop/catalogue.md)可查看在售商品的原页、价格和交付方式。[订单与售后说明](https://ultralinktls.cn/GGOD/guide/shop-orders-and-support)说明查询方式，以及自动发货和人工发货适用的不同售后约定。
+- [公开报价（JSON）](https://ultralinktls.cn/GGOD/shop/merchant-feed.json)列出商品原页和人民币报价。自动发货商品在公开库存可核对时提供数量，人工发货商品可省略库存。
 - 英文读者可查看 [Store and order support (English)](https://ultralinktls.cn/GGOD/guide/service-en)。
