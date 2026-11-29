@@ -85,15 +85,16 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 
 ## Gemini Ultra 家庭组邀请与 30 天席位怎么核对
 
-用三个虚拟情形练习。先在准备入组的个人 Google 账号里查家庭组状态。若考虑购买 G神商城的 Google AI Ultra 5x 家庭组席位，再核对商品约定的 30 天权益从何时起算。邀请有效期由 Google 规定，席位起算时间向商城确认。
+用四个虚拟情形练习。Google 的方案表把 Ultra 5x 和 Ultra 20x 列为不同的 Gemini 用量档位。Google 家人群组最多有 1 位管理员和 5 位成员。G神商城这款商品由客服人工邀请，交付一个 30 天席位。先在准备入组的个人 Google 账号里查家庭组状态，再向商城确认权益起算时间。邀请有效期按 Google 的规则单独核对。
 
 | 情形 | 可以确认什么 | 下一步 |
 | --- | --- | --- |
 | 12 月 1 日发出邀请，12 月 17 日打开时显示过期 | 已超过 Google 规定的两周。仅凭发出日期无法推算这笔订单的权益结束时间。 | 联系发出邀请的管理员核查重发。商城订单可用订单号联系商家确认权益起算日。 |
 | 收到邀请的邮箱是 A，浏览器当时登录的是 B，再点开显示已使用 | Google 的邀请链接只能使用一次。需要查看两个账号才能确认哪个账号入了组。 | 分别查看 A、B 的家人群组状态。凭原订单核对目标账号及后续安排，保留邀请链接以供自己查阅。 |
 | 准备入组的账号管理着另一个家人群组，或处于受监督状态 | Google 限制这两类账号直接退出。 | 付款前按官方角色说明确认资格，保留现有家庭共享设置。 |
+| `order@example.com` 已收到商城付款通知，`member@example.com` 没收到 Google 邀请 | 前者用于接收订单通知和查单，后者用于接收并接受入组邀请。付款通知只能确认订单付款状态。 | 用下单邮箱从「我的订单」找回该笔订单。凭订单号请 G神客服核对邀请的发送状态和收件地址，再用 `member@example.com` 查收邀请。 |
 
-[Google 家人群组规则与邀请排查](https://support.google.com/families/answer/6317858?hl=zh-Hans) · [G神整理的邀请核对步骤](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#invitation-check) · [G神商城家庭组席位商品原页](https://ultralinktls.cn/GGOD/shop/product/SKUEFF514E78A414BF89BE1CBE00FB4BC5C)
+[Google 官方 AI 方案对比](https://one.google.com/about/google-ai-plans/?hl=en) · [Google 家人群组规则与邀请排查](https://support.google.com/families/answer/6317858?hl=zh-Hans) · [G神整理的邀请核对步骤](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#invitation-check) · [G神商品原页的下单与邀请邮箱说明](https://ultralinktls.cn/GGOD/shop/product/SKUEFF514E78A414BF89BE1CBE00FB4BC5C#gemini-order-invitation-email) · [打开 G神「我的订单」](https://ultralinktls.cn/GGOD/order)
 
 用一笔合成报价核对引用和导出。Google 云端硬盘原表 V1 的小计是 8 × 12.40 = 99.20。将原表单价改为 15.20（V2），在 Gemini Notebook 刷新来源后核对引用指向 V2 对应行，小计应为 121.60。导出 Google 表格后，把副本的单价改为 16.10，手工复算为 128.80。这次改动只作用于导出副本。如果从 XLSX 开始，先上传到 Google 云端硬盘，用 Google 表格打开，选择「文件 → 另存为 Google 表格」，再把新建的表添加为 Notebook 来源。 [下载 XLSX 样例](https://ultralinktls.cn/GGOD/assets/gemini-notebook-source-check.xlsx) · [Google 的 Excel 转换说明](https://support.google.com/a/users/answer/9331167?hl=zh-Hans) · [G神经营方的核对练习](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#notebook-source-sync) · [Google 导入与同步来源](https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DDesktop&hl=zh-Hans) · [Google 导出表格与引用](https://support.google.com/gemininotebook/answer/16206563?hl=zh-Hans)
 
