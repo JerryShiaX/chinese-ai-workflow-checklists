@@ -56,6 +56,17 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 
 [OpenAI 聊天与文件保留说明](https://help.openai.com/zh-hans-cn/articles/8983778-chat-and-file-retention-in-chatgpt) · [OpenAI 项目与上传上限](https://help.openai.com/zh-hans-cn/articles/10169521-projects-in-chatgpt) · [G神经营方整理的到期后核对步骤](https://ultralinktls.cn/GGOD/guide/renewal#same-account-after-expiry)
 
+### 关闭续费后还剩三天，买下一期前怎么核对
+
+两个假设都只核对页面和原订单，无需付款。把「当前是否仍有 Plus」和「想继续使用哪个账号」分开记。
+
+| 看到的情况 | 先核对什么 |
+| --- | --- |
+| 自己的账号已关闭自动续费，但仍显示 Plus，原账单显示三天后到期 | 当前会员仍在有效期。先回原渠道核对到期日和扣款状态。要用 G神本人账号版，等旧订阅结束、同一个个人账号显示 Free 后，再核对商品条件。 |
+| 曾收到一个成品账号，到期后要继续用同一个账号 | 找到原购买订单。再次付款前，向客服确认能否给同一个账号续期，以及新周期从哪天开始。看到相同的商品标题只能确认商品类型。新买的账号不会带入旧账号的聊天。 |
+
+[OpenAI 账号与订阅核对说明](https://help.openai.com/zh-hans-cn/articles/20001056-troubleshooting-chatgpt-subscription-access-and-account-changes) · [G神两款 Plus 的续期区别](https://ultralinktls.cn/GGOD/shop/category/chatgpt#plus-delivery) · [成品号原页的同账号续期说明](https://ultralinktls.cn/GGOD/shop/product/SKU2FCB3C69CD284227A825CABFD641E118#ready-account-delivery-and-billing)
+
 ## 用三个情形核对该开哪一页
 
 | 遇到的情况 | 下一步 |
