@@ -53,6 +53,20 @@
     <p>如果银行明细显示 145.10 元已含税费和银行手续费，实付就记 145.10 元。另一份同口径报价为 144.95 元时，差额是 0.15 元。只有确实另扣的费用才加一次。</p>
     <details><summary>换算时什么时候取整</summary><p>在练习中先完成外币乘汇率和人民币费用相加，再把合计保留两位小数。核对自己的实际账单时，以银行卡最终入账的每一笔为准。</p></details>
     <p class="links"><a href="samples/cny-cost-examples.json" download>下载三组输入与答案</a><a href="https://ultralinktls.cn/GGOD/guide/cost-calculator">用公开计算器复算</a></p>
+    <section id="grok-cursor-billing" aria-labelledby="grok-cursor-billing-title">
+      <h3 id="grok-cursor-billing-title">Grok 周额度还有一半，Cursor 里的 Claude 从哪里扣费？</h3>
+      <p>合成练习。已开通支持第三方模型的个人 The X Subscription。共享周额度剩余 50%，预付余额 8 美元，本月已付额外用量（Additional Usage）4 美元，月度上限 5 美元。用量记录新增一笔已完成的 Cursor Claude 请求，费用为 1 美元。</p>
+      <p>请记下请求的模型、共享周额度、预付余额和本月累计的额外用量费用。再假设预付余额另增加 3 美元，判断还能不能继续发送付费请求。</p>
+      <details><summary>对照账本</summary>
+        <ul>
+          <li>Cursor 的 Claude 属于第三方模型。这一笔从预付余额扣 1 美元，余额变为 7 美元，共享周额度仍剩 50%。</li>
+          <li>本月额外用量费用达到 5 美元。平台确认到限后暂停额外付费请求，符合条件的自有模型仍可用剩余周额度。</li>
+          <li>另补 3 美元只会把预付余额增到 10 美元，累计费用和月度上限仍各为 5 美元。自动充值是另一项可选设置，余额降到设定阈值时才会按已保存的付款方式补充余额。</li>
+        </ul>
+        <p>核对实际账单时，在 Grok Dashboard 的 Usage 查看周用量，再到 Billing &amp; invoices → Additional usage credits 查看余额、月度上限和自动充值设置。这道题的费用是假设数值，实际金额以用量记录为准。</p>
+      </details>
+      <p class="links"><a href="https://docs.x.ai/x-subscription/usage-limits">xAI 共享周额度</a><a href="https://cursor.com/help/account-and-billing/overages">Cursor 第三方模型计费</a><a href="https://docs.x.ai/x-subscription/extra-usage">xAI 预付余额与自动充值</a><a href="https://docs.x.ai/x-subscription/spending-caps">xAI 月度额外用量上限</a><a href="https://ultralinktls.cn/GGOD/guide/grok-subscription-and-delivery#cursor-prepaid-usage">G神指南的逐项核对方法</a></p>
+    </section>
   </article>
   <article id="merchant-offer-check" aria-labelledby="merchant-offer-title">
     <h2 id="merchant-offer-title">ChatGPT Plus 和 Claude Pro，去哪里核对原页和交付？</h2>
