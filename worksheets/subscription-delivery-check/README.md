@@ -83,6 +83,8 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 
 [Google 家人群组规则与邀请排查](https://support.google.com/families/answer/6317858?hl=zh-Hans) · [G神整理的邀请核对步骤](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#invitation-check) · [G神商城家庭组席位商品原页](https://ultralinktls.cn/GGOD/shop/product/SKUEFF514E78A414BF89BE1CBE00FB4BC5C)
 
+用一笔合成报价核对引用和导出。Google 云端硬盘原表 V1 的小计是 8 × 12.40 = 99.20。将原表单价改为 15.20（V2），在 Gemini Notebook 刷新来源后核对引用指向 V2 对应行，小计应为 121.60。导出 Google 表格后，把副本的单价改为 16.10，手工复算为 128.80。这次改动只作用于导出副本。 [G神经营方的核对练习](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#notebook-source-sync) · [Google 导入与同步来源](https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DDesktop&hl=zh-Hans) · [Google 导出表格与引用](https://support.google.com/gemininotebook/answer/16206563?hl=zh-Hans)
+
 ## 已有 Plus，要升级 Pro 时怎么核对
 
 下面两个情形使用虚拟日期。用于演练从哪份凭据确认生效时间、原续费渠道和待处理事项。
