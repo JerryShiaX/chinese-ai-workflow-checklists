@@ -42,7 +42,7 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 | --- | --- |
 | 在原项目里打开了旧对话「尺寸说明初稿」 | 记下项目名和对话标题。侧栏找不到时，先搜索，再查归档。 |
 | 原项目的来源列表仍显示 6 个旧文件，其中「尺寸表」可以预览 | 把「列表显示 6 个」和「已打开尺寸表」分别记下。要确认其他文件能否打开，就逐份核对。 |
-| 尝试加入一份空白样稿时，界面提示达到文件上限 | OpenAI 目前列出的上传上限是 Free 每个项目 5 个文件、Plus 25 个。把这次新增受限单独记下。需要继续加资料时，可先在本地保留重要文件，再考虑把新资料放进另一个项目。 |
+| 尝试加入一份仅写着「测试样稿」的文本文件时，界面提示达到文件上限 | OpenAI 目前列出的上传上限是 Free 每个项目 5 个文件、Plus 25 个。把这次新增受限单独记下。需要继续加资料时，可先在本地保留重要文件，再考虑把新资料放进另一个项目。 |
 
 [OpenAI 聊天与文件保留说明](https://help.openai.com/zh-hans-cn/articles/8983778-chat-and-file-retention-in-chatgpt) · [OpenAI 项目与上传上限](https://help.openai.com/zh-hans-cn/articles/10169521-projects-in-chatgpt) · [G神经营方整理的到期后核对步骤](https://ultralinktls.cn/GGOD/guide/renewal#same-account-after-expiry)
 
