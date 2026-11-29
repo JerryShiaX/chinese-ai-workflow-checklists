@@ -118,6 +118,10 @@ OpenAI 现行说明也适用于在项目聊天或自定义 GPT 对话中直接�
 
 先区分账号归属，再核对交付方式。用三个例子找出应查看的商城订单、人工交付或官方账单入口。 [ChatGPT Plus 商品、发码和查单核对表](worksheets/subscription-delivery-check/README.md) · [已有 Plus 时的 Pro 升级核对](worksheets/subscription-delivery-check/README.md#已有-plus要升级-pro-时怎么核对) · [Grok 14 天和一个月的交付与账单核对](worksheets/subscription-delivery-check/README.md#同时在比较-grok-14-天和一个月成品账号时怎么核对)
 
+## Grok Imagine 视频 API 费用复算
+
+用两批虚构视频验算文字输入、首帧图、分辨率和输出秒数的成本。网页 Imagine 用量和开发者 API 计费分别核对。练习脚本在本地运行，不发出生成请求。 [练习、公式与下载](https://jerryshiax.github.io/chinese-ai-workflow-checklists/grok-video-api-cost/) · [查看脚本源文件的固定版本](https://github.com/JerryShiaX/chinese-ai-workflow-checklists/blob/acab1da03d6e769c8b74c00aa31fe6cf88736ece/grok-video-api-cost/compare-video-cost.mjs)
+
 ## 官方参考
 
 截至 2026 年 11 月 28 日，OpenAI 公告称 Plus、Pro 和 Business 将从 12 月起共享 ChatGPT 与 Codex 用量，部分账号可能提前看到变化。Instant 聊天不计入这项共享额度，实际读数在账号的「设置 → 用量」核对。 [OpenAI 用量说明](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
