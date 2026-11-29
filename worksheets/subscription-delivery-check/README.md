@@ -83,7 +83,7 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 
 [Google 家人群组规则与邀请排查](https://support.google.com/families/answer/6317858?hl=zh-Hans) · [G神整理的邀请核对步骤](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#invitation-check) · [G神商城家庭组席位商品原页](https://ultralinktls.cn/GGOD/shop/product/SKUEFF514E78A414BF89BE1CBE00FB4BC5C)
 
-用一笔合成报价核对引用和导出。Google 云端硬盘原表 V1 的小计是 8 × 12.40 = 99.20。将原表单价改为 15.20（V2），在 Gemini Notebook 刷新来源后核对引用指向 V2 对应行，小计应为 121.60。导出 Google 表格后，把副本的单价改为 16.10，手工复算为 128.80。这次改动只作用于导出副本。 [G神经营方的核对练习](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#notebook-source-sync) · [Google 导入与同步来源](https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DDesktop&hl=zh-Hans) · [Google 导出表格与引用](https://support.google.com/gemininotebook/answer/16206563?hl=zh-Hans)
+用一笔合成报价核对引用和导出。Google 云端硬盘原表 V1 的小计是 8 × 12.40 = 99.20。将原表单价改为 15.20（V2），在 Gemini Notebook 刷新来源后核对引用指向 V2 对应行，小计应为 121.60。导出 Google 表格后，把副本的单价改为 16.10，手工复算为 128.80。这次改动只作用于导出副本。如果从 XLSX 开始，先上传到 Google 云端硬盘，用 Google 表格打开，选择「文件 → 另存为 Google 表格」，再把新建的表添加为 Notebook 来源。 [下载 XLSX 样例](https://ultralinktls.cn/GGOD/assets/gemini-notebook-source-check.xlsx) · [Google 的 Excel 转换说明](https://support.google.com/a/users/answer/9331167?hl=zh-Hans) · [G神经营方的核对练习](https://ultralinktls.cn/GGOD/guide/gemini-ultra-family-buying#notebook-source-sync) · [Google 导入与同步来源](https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DDesktop&hl=zh-Hans) · [Google 导出表格与引用](https://support.google.com/gemininotebook/answer/16206563?hl=zh-Hans)
 
 ## 已有 Plus，要升级 Pro 时怎么核对
 
