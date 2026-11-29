@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok Imagine API 视频怎么计费？两批视频费用复算</title>
+<meta name="description" content="对比 Grok Imagine 网页订阅和开发者 API。用 Grok Imagine Video 1.5 Lite 的模拟批次复算 720p、1080p、输出秒数和输入图费用。">
+<link rel="canonical" href="https://jerryshiax.github.io/chinese-ai-workflow-checklists/grok-video-api-cost/">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header>
+  <div class="column">
+    <h1>Grok Imagine 视频 API 费用复算</h1>
+    <p>在 Grok 网页里做视频时看账号的用量。程序调用开发者 API 时，按模型的费率单独计费。这个练习用两笔虚构批次对照分辨率、秒数和输入图片费用。</p>
+    <nav aria-label="练习导航"><a href="../">全部练习</a><a href="compare-video-cost.mjs" download>下载 Node.js 复算脚本</a></nav>
+  </div>
+</header>
+<main class="column">
+  <article id="estimate">
+    <h2>两批视频一共多少钱？</h2>
+    <p>第一批是 2 条 6 秒的 720p 文字生视频。第二批是 3 条 5 秒的 1080p 图生视频，每次请求使用一张首帧图。两批均用 <code>grok-imagine-video-1.5-lite</code>。示例按 2026 年 11 月 29 日所查的官方美元费率，金额未含税。</p>
+    <ul>
+      <li>720p 输出每秒 0.03 美元，1080p 每秒 0.14 美元</li>
+      <li>输入图每张 0.01 美元，纯文字批次没有输入图</li>
+    </ul>
+    <details>
+      <summary>展开复算结果</summary>
+      <ul>
+        <li>720p 批次：2 × 6 秒 × 0.03 美元＝0.36 美元</li>
+        <li>1080p 批次：3 × 5 秒 × 0.14 美元＋3 × 0.01 美元＝2.13 美元</li>
+        <li>合计 2.49 美元</li>
+      </ul>
+      <p>下载后运行 <code>node compare-video-cost.mjs</code>，即可在本地复算。这段代码不联网，也不发出视频生成请求。</p>
+    </details>
+    <p class="links"><a href="https://docs.x.ai/developers/pricing#image-video-api">查官方 API 费率</a><a href="https://docs.x.ai/developers/models/grok-imagine-video-1.5-lite">查模型的分辨率和输入类型</a></p>
+  </article>
+  <article id="choose">
+    <h2>购买前该查订阅、API 还是商品的交付说明？</h2>
+    <ul>
+      <li>只在 Grok 网页里生成：查看本人账号的 Imagine 入口、可选分辨率和使用额度。</li>
+      <li>在脚本或应用里生成：先从开发者价目表确认目标模型、输出规格和媒体输入费用，再用实际账单核对。</li>
+      <li>查看 G神商城人工交付商品：两款商品页写明交付账号和有效期，均未列开发者 API 额度。对于官方套餐的授权和账单，以官方说明为准。</li>
+    </ul>
+    <p class="links"><a href="https://x.ai/pricing">查官方套餐中的 API 计费说明</a><a href="https://ultralinktls.cn/GGOD/guide/grok-subscription-and-delivery#grok-imagine-usage" referrerpolicy="origin">核对 G神指南中的网页用量与分辨率</a><a href="https://ultralinktls.cn/GGOD/shop/category/grok" referrerpolicy="origin">查商城商品的期限与交付</a></p>
+  </article>
+</main>
+<footer class="column"><p>由 G神商城运营方编写。练习采用虚构批次，商品交付按原页，API 费率按官方实时文档核对。</p></footer>
+</body>
+</html>
