@@ -82,6 +82,8 @@ Rev B 第 17 页明确替代 Rev A。ARC-40 的现行包装为每箱 10 件。�
 
 验收时核对样品预计 **11 月 23 日**到，标明本周证据 v3。**11 月 20 日**属于作废安排，展位仍待确认。用实际生成的文件名和版本核对引用。[完整练习](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-projects#three-versioned-inputs)
 
+核对仅项目记忆时，在私有项目资料中放入合成标签 `IN-WEEK-23`，另在项目外的普通聊天中写入 `OUT-WEEK-48`。在项目设置切换为仅项目记忆并保存。等设置生效后，在项目内外各开新聊天，询问能看到哪些周报标签及来源，提问里不写标签本身。检查项目内能否读到前者，以及内外是否混入另一侧的资料，以账号实际设置为准。 [练习与验收表](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-projects#project-memory-scope) · [OpenAI 项目记忆说明](https://help.openai.com/zh-hans-cn/articles/10169521-projects-in-chatgpt)
+
 ## 自定义 GPT 无法新建，怎样复用发货摘要规则
 
 先核对个人套餐的创建资格，再用同一个项目做两次摘要。第二轮把 D17 的日期从 12 月 5 日改成 12 月 6 日，D18 从待确认转为已确认，新增 D19 仍须保留空白日期。 [两周输入、固定指令和参考答案](worksheets/weekly-delivery-project/README.md)
