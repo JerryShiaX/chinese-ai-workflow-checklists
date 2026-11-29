@@ -55,6 +55,18 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 | 商城订单付款后会收到什么 | G神这款 Claude Pro 商品交付单独的成品账号，由客服人工办理。付款前先向商家确认交付时间，并在商品原页核对账号和售后约定。 [回到上方商品对照表](#付款前核对商品) |
 | 原来自己订的 Claude Pro 何时续费 | 网页购买查原账号的 Claude 账单，App 内购买查原应用商店。结算日期、已付周期和商家约定的质保日期分别记录。 [Anthropic 官方账单说明](https://support.claude.com/zh-CN/articles/8325618) · [用虚拟日期练习核对订阅与质保期限](https://jerryshiax.github.io/chinese-ai-workflow-checklists/claude-period-check/) |
 
+### 下单、验证和登录分别看哪个邮箱
+
+下面的地址只用于演示。付款后先保留购买订单号。
+
+| 合成示例 | 用途与核对方法 |
+| --- | --- |
+| 下单邮箱 `order@example.com` | 商城的付款确认和人工交付完成通知发到这个邮箱。在「我的订单」用这个邮箱完成验证后查单。 |
+| 制作验证邮箱 `verify@example.com` | 按商品说明准备可正常收信的海外邮箱，自行完成验证。下单前向客服确认能否使用同一个下单邮箱。 |
+| Claude 登录邮箱 `login@example.com` | 以交付的账号所关联的邮箱为准。Anthropic 目前不支持修改关联邮箱。收货前核对该账号的登录方式和邮箱能否长期访问。 |
+
+[G神商城邮箱核对说明](https://ultralinktls.cn/GGOD/guide/claude-pro-max-buying#claude-pro-email-roles) · [Anthropic 关联邮箱说明](https://support.claude.com/zh-CN/articles/8452276-%E6%88%91%E5%A6%82%E4%BD%95%E6%9B%B4%E6%94%B9%E4%B8%8E%E6%88%91%E7%9A%84%E8%B4%A6%E6%88%B7%E5%85%B3%E8%81%94%E7%9A%84%E7%94%B5%E5%AD%90%E9%82%AE%E4%BB%B6%E5%9C%B0%E5%9D%80)
+
 ### Claude Max 和 Ultra 的交付时间怎么核对
 
 - **Claude Max 成品账号**在邮箱验证完成后开始制作，预计两天内由客服线上交付。质保期一个月，符合商品约定的封号可免费换新，最多三次。 [Claude Max 商品原页](https://ultralinktls.cn/GGOD/shop/product/SKU-CLAUDE-MAX-5X-PREVIEW?via=github-delivery-checklist)
