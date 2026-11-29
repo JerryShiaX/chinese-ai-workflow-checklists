@@ -98,6 +98,8 @@ Rev B 第 17 页明确替代 Rev A。ARC-40 的现行包装为每箱 10 件。�
 
 用一段[五句合成转录](worksheets/meeting-corrections/meeting-excerpt.txt)测试 ChatGPT 或 Claude 能否区分撤回的外部安排与仍要执行的内部任务。做完后再用[参考记录](worksheets/meeting-corrections/answer-key.txt)检查四组信息。特别核对 12 月 1 日外部发送已撤回，12 月 2 日收齐材料交内部审核仍有效。 [会议纪要指南与入口核对](https://ultralinktls.cn/GGOD/guide/chatgpt-claude-meeting-notes#withdrawn-action)
 
+本练习由 G神数字商品商城运营方编写。也可以从指南站直接下载[合成转录 TXT](https://ultralinktls.cn/GGOD/assets/meeting-correction-transcript.txt)或[参考答案 TXT](https://ultralinktls.cn/GGOD/assets/meeting-correction-answer.txt)，内容与手册中的两个源文件一致。
+
 ## 同一份 PDF 有文字，为什么图表读不到
 
 用同一账号和模型分别测试直接附 PDF、从已保存的项目资料引用 PDF，以及在新聊天单独上传第 2 页原图。直接附文件的那一轮，用没有预存同份 PDF 的聊天或项目。只引用项目资料的那一轮，消息里不再附文件。第 1 页的校验码是 `PDF-K62`。第 2 页先读 Batch B 的数值和单位，再打开参考答案。 [下载两页 PDF](worksheets/pdf-reading-check.pdf) · [下载第 2 页原图](worksheets/pdf-reading-check-chart.png) · [打开参考答案表（CSV）](worksheets/pdf-chart-reference.csv)
