@@ -26,7 +26,7 @@
   <div class="column">
     <h1>ChatGPT Free 与 Plus 实操练习</h1>
     <p>用同一份材料试两次，再核对结果。表格、PDF 和账单练习的合成资料可以下载。 <a href="https://ultralinktls.cn/GGOD/guide/practice.atom" type="application/atom+xml">订阅 G神 AI 实战（Atom）</a></p>
-    <nav aria-label="练习目录"><a href="#csv">表格复算</a><a href="#pdf">PDF 图表</a><a href="#export-quote-check">外贸报价复核</a><a href="#meeting-text-check">会议文字核对</a><a href="#billing">账单换算</a><a href="#merchant-offer-check">商品与交付核对</a><a href="api-credit-check/">API 积分练习</a><a href="claude-period-check/">Claude 订阅日期练习</a></nav>
+    <nav aria-label="练习目录"><a href="#csv">表格复算</a><a href="#pdf">PDF 图表</a><a href="#export-quote-check">外贸报价复核</a><a href="#meeting-text-check">会议文字核对</a><a href="#cloud-task-clock-check">休眠日志</a><a href="#billing">账单换算</a><a href="#merchant-offer-check">商品与交付核对</a><a href="api-credit-check/">API 积分练习</a><a href="claude-period-check/">Claude 订阅日期练习</a></nav>
   </div>
 </header>
 <main class="column">
@@ -82,6 +82,17 @@
       <li>[03][05] 外发恢复时间与能否计入加急费仍待确认。原文未给出法务签字的负责人和期限。</li>
     </ul></details>
     <p class="links"><a href="https://ultralinktls.cn/GGOD/assets/meeting-correction-transcript.txt">下载五句文字转录（TXT）</a><a href="https://ultralinktls.cn/GGOD/assets/meeting-correction-answer.txt">下载参考答案（TXT）</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-claude-meeting-notes#withdrawn-action">查看完整练习和逐项验收方法</a></p>
+  </article>
+  <article id="cloud-task-clock-check" aria-labelledby="cloud-task-clock-check-title">
+    <h2 id="cloud-task-clock-check-title">Codex 与 Claude Code 的休眠实验怎么读日志</h2>
+    <p>把同一份脚本放入本机与云端的空白练习目录，用 Node.js 运行 <code>node cloud-task-clock-check.mjs</code>。脚本约每 10 秒写一行 UTC 时间和序号，共六行。等两个环境都记下首行，再记录实际休眠与唤醒时间，对照两份日志。</p>
+    <details>
+      <summary>查看两份本地对照日志</summary>
+      <p>这次在同一台电脑运行两个进程，其中一个从 09:14:34.240 到 09:14:58.250 UTC 暂停。持续运行的进程在这段时间记录了 09:14:36.255、09:14:46.260、09:14:56.262 UTC。暂停的进程在远离两端边界的区间内没有记录。</p>
+      <p>暂停进程的下一行时间是 09:14:58.251 UTC。这个例子在两端各留 50 毫秒，接近暂停或恢复的记录记为无法判定。跨设备时还要考虑时钟偏差。两份日志都输出了六行，只看最终行数无法判定休眠期间是否执行。</p>
+      <p>这里验证的是读取时间戳的方法。两份日志都在本机生成，云端任务的实际结果需用你的任务日志核对。</p>
+    </details>
+    <p class="links"><a href="samples/cloud-task-local-control.txt" download>下载两份实测本地日志（TXT）</a><a href="https://ultralinktls.cn/GGOD/assets/cloud-task-clock-check.mjs" referrerpolicy="origin">下载 Node.js 校验脚本</a><a href="https://ultralinktls.cn/GGOD/guide/chatgpt-vs-claude-coding#laptop-sleep-cloud-tasks" referrerpolicy="origin">核对四种执行方式与账号条件</a></p>
   </article>
   <article id="billing">
     <h2>人民币入账已含费用，避免重复加</h2>
