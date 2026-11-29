@@ -21,7 +21,14 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 
 用虚拟数字核对一次。结账含税总额 22.40 美元，页面显示抵扣余额 15.00 美元，剩余应付 7.40 美元。部分结账流程仍可能要求备用付款方式。G神商城自动发码商品的专用兑换码在商城购买订单查询，按所购商品说明办理。
 
-[OpenAI 礼品卡资格](https://help.openai.com/zh-hans-cn/articles/20001491-buying-and-redeeming-openai-gift-cards) · [OpenAI 钱包结账及抵扣说明](https://help.openai.com/zh-hans-cn/articles/20001508-using-your-chatgpt-balance) · [购买渠道与两类码的查询入口](https://ultralinktls.cn/GGOD/guide/how-to-subscribe#gift-card)
+用两个情形核对领取后发生什么。先判断变化出现在哪个余额，再看账号显示的套餐。
+
+| 假设 | 到哪里核对 |
+| --- | --- |
+| 符合条件的 Free 个人账号收到同一结算币种的赠送用量额度 | 购买后 30 天内领取。领取后的额度通常从领取日起 12 个月内使用，地区例外见官方说明。账号仍是 Free，额度只用于该账号支持的按量功能。 |
+| 符合美国所在地和美元结算条件的账号已经兑换 OpenAI 礼品卡 | 在「设置 → 账单」查看美元钱包。可在符合条件的 ChatGPT 网页结账抵扣订阅费，兑换礼品卡本身不会开通 Plus。 |
+
+[OpenAI 赠送用量额度](https://help.openai.com/zh-hans-cn/articles/20001417-gifting-credits-in-chatgpt) · [OpenAI 礼品卡资格](https://help.openai.com/zh-hans-cn/articles/20001491-buying-and-redeeming-openai-gift-cards) · [OpenAI 钱包结账及抵扣说明](https://help.openai.com/zh-hans-cn/articles/20001508-using-your-chatgpt-balance) · [G神经营方的购买与额度核对说明](https://ultralinktls.cn/GGOD/guide/how-to-subscribe#gift-card)
 
 ## 买之前演练一次旧聊天怎么留
 
