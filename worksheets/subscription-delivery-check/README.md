@@ -67,6 +67,20 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 
 [OpenAI 账号与订阅核对说明](https://help.openai.com/zh-hans-cn/articles/20001056-troubleshooting-chatgpt-subscription-access-and-account-changes) · [G神两款 Plus 的续期区别](https://ultralinktls.cn/GGOD/shop/category/chatgpt#plus-delivery) · [成品号原页的同账号续期说明](https://ultralinktls.cn/GGOD/shop/product/SKU2FCB3C69CD284227A825CABFD641E118#ready-account-delivery-and-billing)
 
+### 练习：同样显示 Free，Google Play 到什么状态才考虑去官网开通？
+
+三份记录均为虚构。假设原续费日是 11 月 27 日，你在 11 月 29 日打开原来的 ChatGPT 个人账号，三份都显示 Free。先只看下表第二列，写下各自下一步，再和第三列对照。
+
+| 记录 | 付款时的 Google 账号显示 | 应采取的下一步 |
+| --- | --- | --- |
+| A | ChatGPT 订阅付款失败，修复付款方式后仍能恢复 | 按原渠道处理。准备换渠道时，先确认旧订阅停止续费并已结束。 |
+| B | ChatGPT 订阅已结束，清楚显示不会继续续费 | 可以在原 ChatGPT 账号的官网页面核对可用套餐。 |
+| C | ChatGPT 订阅仍有效，订单记录里有当期付款 | 先核对 ChatGPT 登录账号。原账号仍显示 Free 时，记下付款日期和 Google Play 订单号，联系 OpenAI 支持再考虑另购。 |
+
+把核对结果记成四栏：查看时间、原购买平台、原平台订阅状态、ChatGPT 当前套餐。对照 A 和 B 时，只改原平台状态，再看下一步是否改变。
+
+[Google Play 续费宽限期](https://support.google.com/googleplay/answer/17156318?hl=zh-Hans) · [Google Play 冻结与恢复规则](https://developer.android.com/google/play/billing/lifecycle/subscriptions#account-hold) · [OpenAI 跨渠道订阅说明](https://help.openai.com/zh-hans-cn/articles/20001043-how-do-i-avoid-being-charged-twice-if-i-subscribe-to-chatgpt-on-ios-android-and-the-web) · [G神商城经营方整理的 Google Play 订阅状态核对表](https://ultralinktls.cn/GGOD/guide/chatgpt-plus#google-play-pending-renewal)
+
 ## 用三个情形核对该开哪一页
 
 | 遇到的情况 | 下一步 |
