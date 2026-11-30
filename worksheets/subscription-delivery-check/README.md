@@ -91,6 +91,8 @@ ChatGPT Plus 本人账号自助版支持支付宝和微信支付。付款确认�
 
 [打开 G神「我的订单」](https://ultralinktls.cn/GGOD/order) · [核对 G神交付和售后](https://ultralinktls.cn/GGOD/guide/shop-orders-and-support?via=github-delivery-checklist) · [OpenAI 官方发票说明](https://help.openai.com/en/articles/12356340-finding-past-chatgpt-invoices)
 
+合成练习中，Plus 本人账号版订单显示「已发货」且有兑换码，本人账号仍显示 Free，兑换尚未提交，说明商城已交付、订阅尚未办理。提交兑换后，先查办理结果，再回本次办理的本人账号核对套餐，可打开[订单交付核对练习](https://ultralinktls.cn/GGOD/guide/shop-orders-and-support#order-delivery-reconciliation)或[下载练习文本](https://ultralinktls.cn/GGOD/assets/order-delivery-reconciliation.txt)。
+
 查问题时记下商品、支付时间和页面显示的交付状态。给客服订单号即可开始核查。账号密码、验证码和完整 Session 请勿填到问卷、文章评论或客服聊天。
 
 ## 同时在比较 Claude Pro 时怎么核对
